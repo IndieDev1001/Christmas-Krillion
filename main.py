@@ -3,8 +3,8 @@ import random
 
 from fastapi import FastAPI, HTTPException, Query
 
-from backend.questions import QUESTIONS
-from backend.answer_matcher import grade_question, validate_questions
+from questions import QUESTIONS
+from answer_matcher import grade_question, validate_questions
 
 app = FastAPI(title="Christmas Krillion")
 
@@ -126,7 +126,7 @@ def check_answer(
 
 # Developer-only: see exactly how an answer is graded while you tune questions.
 # Off by default because it reveals which answer matched. Start the server with
-#   KRILLION_DEBUG=1 uvicorn backend.main:app --reload
+#   KRILLION_DEBUG=1 uvicorn main:app --reload
 if os.getenv("KRILLION_DEBUG") == "1":
 
     @app.get("/debug/grade")

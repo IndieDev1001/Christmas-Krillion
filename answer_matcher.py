@@ -549,12 +549,17 @@ def _expand(ans: str, kind: str) -> list[str]:
     return out
 
 
+def expand_answer_variants(answer: str, kind: str = "text") -> list[str]:
+    """Return the explicit answer spellings accepted by the matcher."""
+    return _expand(answer, kind)
+
+
 @lru_cache(maxsize=4096)
 def _accepted_norms(answers: tuple, kind: str, date_mode: bool):
     seen: set = set()
     out: list[tuple[Norm, str]] = []
     for ans in answers:
-        for variant in _expand(str(ans), kind):
+        for variant in expand_answer_variants(str(ans), kind):
             for n in _norm_variants(variant, date_mode):
                 sig = (n.key, n.date)
                 if n.tokens and sig not in seen:
