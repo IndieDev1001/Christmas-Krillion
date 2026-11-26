@@ -11,6 +11,10 @@ class ExportGameTests(unittest.TestCase):
 
         self.assertEqual(len(pack["questions"]), len(QUESTIONS))
         self.assertEqual(
+            pack["description"],
+            "A holiday trivia game where you get more points the rarer your answer is to the prompt. Based off of Krillion.io",
+        )
+        self.assertEqual(
             [question["prompt"] for question in pack["questions"]],
             [question["question"] for question in QUESTIONS],
         )
