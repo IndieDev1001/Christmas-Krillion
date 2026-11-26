@@ -134,7 +134,7 @@ def build_pack(
         "format": "deep-dive",
         "version": 2,
         "title": title.strip(),
-        "description": "A holiday trivia game built from the Christmas Krillion Python question bank.",
+        "description": "A holiday trivia game where you get more points the rarer your answer is to the prompt. Based off of Krillion.io",
         "seconds": seconds,
         "categories": categories,
         "questions": converted_questions,
