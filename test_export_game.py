@@ -20,11 +20,52 @@ class ExportGameTests(unittest.TestCase):
         )
         self.assertEqual(
             sorted(category["points"] for category in pack["categories"]),
-            sorted({question["points"] for question in QUESTIONS}),
+            [10, 15, 30, 60, 85, 100],
         )
-        self.assertIn("Father Christmas", [
-            answer["text"] for answer in pack["questions"][0]["answers"]
-        ])
+        first_question_answers = {
+            answer["text"]: answer["category"]
+            for answer in pack["questions"][0]["answers"]
+        }
+        self.assertEqual(
+            first_question_answers,
+            {
+                "Dasher": "christmas-tree",
+                "Dancer": "christmas-tree",
+                "Prancer": "christmas-wreath",
+                "Vixen": "christmas-tree-topper",
+                "Comet": "christmas-candle",
+                "Cupid": "one-in-a-rudolph",
+                "Donner": "christmas-wreath",
+                "Blitzen": "christmas-candle",
+                "Rudolph": "santa",
+            },
+        )
+        category_ids = {category["id"] for category in pack["categories"]}
+        for question in pack["questions"]:
+            self.assertEqual(
+                {answer["category"] for answer in question["answers"]},
+                category_ids,
+            )
+        self.assertIn(
+            "1939",
+            next(
+                category["message"]
+                for category in pack["categories"]
+                if category["id"] == "one-in-a-rudolph"
+            ),
+        )
+
+    def test_rejects_answer_assigned_to_unknown_category(self):
+        question = {
+            "id": 1,
+            "question": "Name one of Santa's reindeer",
+            "points": 10,
+            "answers": ["Rudolph"],
+            "answer_categories": {"unknown": ["Rudolph"]},
+        }
+
+        with self.assertRaisesRegex(ValueError, "unknown answer category"):
+            build_pack([question])
 
     def test_rejects_question_types_the_offline_game_cannot_match(self):
         with self.assertRaisesRegex(ValueError, "supports text and person"):

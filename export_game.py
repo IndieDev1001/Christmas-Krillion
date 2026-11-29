@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any
 
 from answer_matcher import expand_answer_variants, validate_questions
-from questions import QUESTIONS
+from questions import ANSWER_CATEGORIES, DEFAULT_ANSWER_CATEGORY, QUESTIONS
 
 
 ROOT = Path(__file__).resolve().parent
@@ -60,15 +60,54 @@ def build_pack(
     if any(type(value) is not int or not 0 <= value <= 10_000 for value in points):
         raise ValueError("Question points must be whole numbers from 0 to 10,000.")
 
-    categories = [
-        {
-            "id": f"points-{value}",
-            "name": f"{value} points",
-            "points": value,
-            "color": CATEGORY_COLORS[index % len(CATEGORY_COLORS)],
-        }
-        for index, value in enumerate(points)
-    ]
+    has_answer_categories = any("answer_categories" in q for q in questions)
+    if has_answer_categories:
+        category_ids = set()
+        category_names = set()
+        categories = []
+        for index, category in enumerate(ANSWER_CATEGORIES):
+            category_id = category.get("id")
+            name = category.get("name")
+            category_points = category.get("points")
+            message = category.get("message", "")
+            if not isinstance(category_id, str) or not re.fullmatch(
+                r"[a-zA-Z0-9_-]{1,80}", category_id
+            ) or category_id in category_ids:
+                raise ValueError("Answer category IDs must be unique valid identifiers.")
+            if (
+                not isinstance(name, str)
+                or not name.strip()
+                or len(name) > 60
+                or _normalized(name) in category_names
+            ):
+                raise ValueError("Answer category names must be unique and contain 1–60 characters.")
+            if type(category_points) is not int or not 0 <= category_points <= 10_000:
+                raise ValueError("Answer category points must be whole numbers from 0 to 10,000.")
+            if not isinstance(message, str) or len(message) > 160:
+                raise ValueError("Answer category messages must be text up to 160 characters.")
+            category_ids.add(category_id)
+            category_names.add(_normalized(name))
+            categories.append(
+                {
+                    "id": category_id,
+                    "name": name.strip(),
+                    "points": category_points,
+                    "color": CATEGORY_COLORS[index % len(CATEGORY_COLORS)],
+                    "message": message.strip(),
+                }
+            )
+        if DEFAULT_ANSWER_CATEGORY not in category_ids:
+            raise ValueError("The default answer category must match a defined category ID.")
+    else:
+        categories = [
+            {
+                "id": f"points-{value}",
+                "name": f"{value} points",
+                "points": value,
+                "color": CATEGORY_COLORS[index % len(CATEGORY_COLORS)],
+            }
+            for index, value in enumerate(points)
+        ]
 
     converted_questions = []
     for question in questions:
@@ -90,12 +129,36 @@ def build_pack(
         raw_answers = question.get("answers")
         if not isinstance(raw_answers, list) or not 1 <= len(raw_answers) <= 1000:
             raise ValueError(f"Question {qid}: include 1–1,000 answers.")
+        if any(not isinstance(answer, str) for answer in raw_answers):
+            raise ValueError(f"Question {qid}: standalone answers must be strings.")
+
+        answer_category_by_text = {}
+        if has_answer_categories:
+            raw_categories = question.get("answer_categories", {})
+            if not isinstance(raw_categories, dict):
+                raise ValueError(f"Question {qid}: answer_categories must map category IDs to answers.")
+            valid_category_ids = {category["id"] for category in categories}
+            for category_id, category_answers in raw_categories.items():
+                if category_id not in valid_category_ids:
+                    raise ValueError(f"Question {qid}: unknown answer category {category_id!r}.")
+                if not isinstance(category_answers, list) or any(
+                    not isinstance(answer, str) for answer in category_answers
+                ):
+                    raise ValueError(f"Question {qid}: category answers must be lists of strings.")
+                for answer in category_answers:
+                    if answer not in raw_answers:
+                        raise ValueError(
+                            f"Question {qid}: categorized answer {answer!r} is not in answers."
+                        )
+                    if answer in answer_category_by_text:
+                        raise ValueError(
+                            f"Question {qid}: answer {answer!r} is assigned to multiple categories."
+                        )
+                    answer_category_by_text[answer] = category_id
 
         accepted = []
         seen = set()
         for raw_answer in raw_answers:
-            if not isinstance(raw_answer, str):
-                raise ValueError(f"Question {qid}: standalone answers must be strings.")
             variants = expand_answer_variants(raw_answer, kind)
             if not variants:
                 raise ValueError(f"Question {qid}: answer {raw_answer!r} has no usable variants.")
@@ -118,7 +181,11 @@ def build_pack(
             accepted.append(
                 {
                     "text": text,
-                    "category": f"points-{question['points']}",
+                    "category": (
+                        answer_category_by_text.get(raw_answer, DEFAULT_ANSWER_CATEGORY)
+                        if has_answer_categories
+                        else f"points-{question['points']}"
+                    ),
                     "aliases": aliases,
                 }
             )
