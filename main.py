@@ -6,12 +6,15 @@ import random
 
 from fastapi import FastAPI, HTTPException, Query
 
-from questions import QUESTIONS
+from questions import ANSWER_CATEGORIES, DEFAULT_ANSWER_CATEGORY, QUESTIONS
 from answer_matcher import grade_question, validate_questions
 
 app = FastAPI(title="Christmas Krillion")
 
 MAX_ATTEMPTS = 5  # wrong guesses allowed per player per question
+ANSWER_CATEGORY_POINTS = {
+    category["id"]: category["points"] for category in ANSWER_CATEGORIES
+}
 
 # Temporary storage. Everything resets whenever the server restarts.
 PLAYER_SCORES: dict[str, int] = {}
@@ -26,10 +29,27 @@ for _warning in validate_questions(QUESTIONS):
 
 # Remove answer keys before sending questions to players.
 def public_question(question):
+    answer_categories = question.get("answer_categories")
+    points = question["points"]
+    if answer_categories is not None:
+        assigned_answers = {
+            answer
+            for answers in answer_categories.values()
+            for answer in answers
+        }
+        possible_points = [
+            ANSWER_CATEGORY_POINTS[category_id]
+            for category_id, answers in answer_categories.items()
+            if answers
+        ]
+        if len(assigned_answers) < len(question["answers"]):
+            possible_points.append(ANSWER_CATEGORY_POINTS[DEFAULT_ANSWER_CATEGORY])
+        points = max(possible_points, default=ANSWER_CATEGORY_POINTS[DEFAULT_ANSWER_CATEGORY])
+
     data = {
         "id": question["id"],
         "question": question["question"],
-        "points": question["points"],
+        "points": points,
     }
     # Safe extras the frontend can use ("Name 3 reindeer", number keypad, date picker...)
     for key in ("type", "needed", "ordered"):
@@ -40,6 +60,21 @@ def public_question(question):
 
 def find_question(question_id: int):
     return next((q for q in QUESTIONS if q["id"] == question_id), None)
+
+
+def points_for_answer(question, matched):
+    answer_categories = question.get("answer_categories")
+    if answer_categories is None:
+        return question["points"]
+    category_id = next(
+        (
+            category_id
+            for category_id, answers in answer_categories.items()
+            if matched in answers
+        ),
+        DEFAULT_ANSWER_CATEGORY,
+    )
+    return ANSWER_CATEGORY_POINTS[category_id]
 
 
 @app.get("/")
@@ -107,7 +142,7 @@ def check_answer(
 
     points_earned = 0
     if result.correct:
-        points_earned = question["points"]
+        points_earned = points_for_answer(question, result.matched)
         PLAYER_SCORES[player_id] += points_earned
         solved.add(question_id)
     else:
