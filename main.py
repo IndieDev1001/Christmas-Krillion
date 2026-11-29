@@ -1,3 +1,6 @@
+# To run this game, open a terminal and run "ls", followed by "python3 export_game.py"
+# Then, open up Christmas-Krillion.html
+
 import os
 import random
 

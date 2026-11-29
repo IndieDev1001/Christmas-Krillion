@@ -1,32 +1,158 @@
 QUESTIONS = [
     {
         "id": 1,
-        "question": "Who delivers presents on Christmas?",
-        "answers": [
-            "Santa Claus",
-            "Santa",
-            "Father Christmas",
-            "Saint Nicholas",
-            "St. Nicholas"
-        ],
-        "points": 100
+        "question": "Name one of Santa's reindeer",
+        "answers": ["Dasher", "Dancer", "Prancer", "Vixen", "Comet", "Cupid", "Donner", "Blitzen", "Rudolph"],
+        "points": 10,
     },
     {
         "id": 2,
-        "question": "What color is Rudolph's nose?",
-        "answers": [
-            "Red",
-            "Bright red"
-        ],
-        "points": 100
+        "question": "Name something you leave out for Santa or St. Nicholas",
+        "answers": ["Cookies", "Milk", "Carrots", "A letter", "A snack"],
+        "points": 10,
     },
     {
         "id": 3,
-        "question": "Where does Santa live?",
-        "answers": [
-            "North Pole",
-            "The North Pole"
-        ],
-        "points": 200
-    }
+        "question": "Name a religion that does not celebrate Christmas",
+        "answers": ["Judaism", "Islam", "Buddhism", "Hinduism"],
+        "points": 10,
+    },
+    {
+        "id": 4,
+        "question": "Name a Christmas song",
+        "answers": ["Jingle Bells", "Silent Night", "Deck the Halls", "O Holy Night", "We Wish You a Merry Christmas"],
+        "points": 10,
+    },
+    {
+        "id": 5,
+        "question": "Name a Christmas dessert",
+        "answers": ["Gingerbread", "Christmas pudding", "Mince pie", "Yule log", "Fruitcake"],
+        "points": 10,
+    },
+    {
+        "id": 6,
+        "question": "Name a Christmas movie",
+        "answers": ["Elf", "Home Alone", "The Grinch", "A Christmas Story", "It's a Wonderful Life"],
+        "points": 10,
+    },
+    {
+        "id": 7,
+        "question": "Name a Christmas-related holiday",
+        "answers": ["Christmas Eve", "Boxing Day", "Epiphany", "St. Nicholas Day", "Three Kings Day"],
+        "points": 10,
+    },
+    {
+        "id": 8,
+        "question": "Name something present in the Nativity scene",
+        "answers": ["Baby Jesus", "Mary", "Joseph", "A manger", "Shepherds", "Wise men"],
+        "points": 10,
+    },
+    {
+        "id": 9,
+        "question": "Name a Christmas food",
+        "answers": ["Roast turkey", "Ham", "Stuffing", "Roast potatoes", "Mince pies"],
+        "points": 10,
+    },
+    {
+        "id": 10,
+        "question": "Name a Christmas tree decoration",
+        "answers": ["Ornament", "Bauble", "Tinsel", "Star", "Angel", "Lights"],
+        "points": 10,
+    },
+    {
+        "id": 11,
+        "question": "Name a character from Elf",
+        "answers": ["Buddy", "Jovie", "Walter Hobbs", "Papa Elf", "Michael Hobbs"],
+        "points": 10,
+    },
+    {
+        "id": 12,
+        "question": "Name a character from The Grinch (any version)",
+        "answers": ["The Grinch", "Cindy Lou Who", "Max", "Martha May Whovier", "Mayor Augustus MayWho"],
+        "points": 10,
+    },
+    {
+        "id": 13,
+        "question": "Name something you find under a Christmas tree",
+        "answers": ["Presents", "Gifts", "A tree skirt", "Gift bags"],
+        "points": 10,
+    },
+    {
+        "id": 14,
+        "question": "Name a Christmas drink",
+        "answers": ["Eggnog", "Hot chocolate", "Mulled wine", "Apple cider", "Peppermint mocha"],
+        "points": 10,
+    },
+    {
+        "id": 15,
+        "question": "Name a Christmas decoration",
+        "answers": ["Wreath", "Garland", "Stocking", "Nativity scene", "Lights"],
+        "points": 10,
+    },
+    {
+        "id": 16,
+        "question": "Name a stocking stuffer",
+        "answers": ["Candy", "Chocolate", "Socks", "An orange", "Small toys"],
+        "points": 10,
+    },
+    {
+        "id": 17,
+        "question": "Name a plant associated with Christmas",
+        "answers": ["Poinsettia", "Holly", "Mistletoe", "Christmas tree", "Ivy"],
+        "points": 10,
+    },
+    {
+        "id": 18,
+        "question": "Name a popular Christmas food",
+        "answers": ["Turkey", "Ham", "Gingerbread", "Candy cane", "Christmas pudding"],
+        "points": 10,
+    },
+    {
+        "id": 19,
+        "question": "Name a Christmas gift",
+        "answers": ["Toy", "Book", "Clothes", "Perfume", "Electronics"],
+        "points": 10,
+    },
+    {
+        "id": 20,
+        "question": "Name a Christmas travel location",
+        "answers": ["North Pole", "Lapland", "New York City", "Bethlehem", "A ski resort"],
+        "points": 10,
+    },
+    {
+        "id": 21,
+        "question": "Name a country with unique Christmas traditions",
+        "answers": ["Japan", "Mexico", "Iceland", "Sweden", "Philippines"],
+        "points": 10,
+    },
+    {
+        "id": 22,
+        "question": "Name something people dislike about Christmas",
+        "answers": ["Crowded shops", "Holiday stress", "Travel", "Spending money", "Bad weather"],
+        "points": 10,
+    },
+    {
+        "id": 23,
+        "question": "Name a gift from The 12 Days of Christmas",
+        "answers": ["A partridge in a pear tree", "Two turtle doves", "Three French hens", "Five gold rings", "Ten lords-a-leaping"],
+        "points": 10,
+    },
+    {
+        "id": 24,
+        "question": "Name a winter activity",
+        "answers": ["Sledding", "Ice skating", "Skiing", "Building a snowman", "Snowboarding"],
+        "points": 10,
+    },
+    {
+        "id": 25,
+        "question": "Name an artist with a Christmas album",
+        "answers": ["Mariah Carey", "Michael Bublé", "Bing Crosby", "Elvis Presley", "Ariana Grande"],
+        "points": 10,
+    },
+    {
+        "id": 26,
+        "question": "Name a way Santa could get into your house",
+        "answers": ["Down the chimney", "Through the front door", "Through a window", "By magic"],
+        "points": 10,
+    },
 ]
