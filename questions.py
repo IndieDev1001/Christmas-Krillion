@@ -41,7 +41,7 @@ DEFAULT_ANSWER_CATEGORY = "santa"
 
 QUESTIONS = [
     {
-        "id": 1,
+        "id": 1, #Complete
         "question": "Name one of Santa's reindeer",
         "answers": ["Dasher", "Dancer", "Prancer", "Vixen", "Comet", "Cupid", "Donner", "Blitzen", "Rudolph"],
         "answer_categories": {
@@ -49,41 +49,41 @@ QUESTIONS = [
             "christmas-tree": ["Dasher", "Dancer"],
             "christmas-wreath": ["Prancer", "Donner"],
             "christmas-candle": ["Blitzen", "Comet"],
-            "christmas-tree-topper": ["Vixen"],
-            "one-in-a-rudolph": ["Cupid"],
+            "christmas-tree-topper": ["Cupid"],
+            "one-in-a-rudolph": ["Vixen"],
         },
         "points": 10,
     },
     {
-        "id": 2,
+        "id": 2, #Rarity of answers could be improved
         "question": "Name something you leave out for Santa or St. Nicholas",
-        "answers": ["Cookies", "Milk", "Carrots", "A letter", "Mince pie", "Brandy"],
+        "answers": ["Cookies", "Milk", "Carrots", "Letter", "Mince pie", "Brandy", "Alcohol", "Shoes", "Porridge", "Biscuits"],
         "answer_categories": {
-            "santa": ["Cookies"],
-            "christmas-tree": ["Milk"],
-            "christmas-wreath": ["Carrots"],
-            "christmas-candle": ["A letter"],
-            "christmas-tree-topper": ["Mince pie"],
+            "santa": ["Cookies", "Milk"],
+            "christmas-tree": ["Carrots"],
+            "christmas-wreath": ["Shoes", "Biscuits"],
+            "christmas-candle": ["Letter", "Alcohol"],
+            "christmas-tree-topper": ["Mince pie", "Porridge"],
             "one-in-a-rudolph": ["Brandy"],
         },
         "points": 10,
     },
     {
-        "id": 3,
+        "id": 3, #Complete
         "question": "Name a religion that does not celebrate Christmas",
-        "answers": ["Judaism", "Islam", "Buddhism", "Hinduism", "Sikhism", "Shinto"],
+        "answers": ["Judaism", "Islam", "Buddhism", "Hinduism", "Sikhism", "Jehovah's Witnesses", "Jehovah's Witness", "Jainism"],
         "answer_categories": {
             "santa": ["Judaism"],
             "christmas-tree": ["Islam"],
             "christmas-wreath": ["Buddhism"],
             "christmas-candle": ["Hinduism"],
-            "christmas-tree-topper": ["Sikhism"],
-            "one-in-a-rudolph": ["Shinto"],
+            "christmas-tree-topper": ["Sikhism", "Jainism"],
+            "one-in-a-rudolph": ["Jehovah's Witnesses", "Jehovah's Witness"],
         },
         "points": 10,
     },
     {
-        "id": 4,
+        "id": 4, #Needs a lot more possible answers
         "question": "Name a Christmas song",
         "answers": ["Jingle Bells", "Silent Night", "We Wish You a Merry Christmas", "Deck the Halls", "O Holy Night", "Carol of the Bells"],
         "answer_categories": {
@@ -97,7 +97,7 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 5,
+        "id": 5, #Needs a lot more possible answers
         "question": "Name a Christmas dessert",
         "answers": ["Gingerbread", "Mince pie", "Christmas pudding", "Fruitcake", "Yule log", "Panettone"],
         "answer_categories": {
@@ -111,7 +111,7 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 6,
+        "id": 6, #Needs a lot more possible answers
         "question": "Name a Christmas movie",
         "answers": ["Home Alone", "Elf", "The Grinch", "A Christmas Story", "It's a Wonderful Life", "Klaus"],
         "answer_categories": {
@@ -125,13 +125,13 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 7,
+        "id": 7, #Rarity of answers could be improved
         "question": "Name a Christmas-related holiday",
-        "answers": ["Christmas Eve", "Boxing Day", "Advent", "St. Nicholas Day", "Epiphany", "Three Kings Day"],
+        "answers": ["Christmas Eve", "Boxing Day", "St. Nicholas Day", "Epiphany", "Three Kings Day", "Orthodox Christmas", "Hanukkah", "Kwanzaa", "Orthodox Christmas Eve"],
         "answer_categories": {
             "santa": ["Christmas Eve"],
             "christmas-tree": ["Boxing Day"],
-            "christmas-wreath": ["Advent"],
+            "christmas-wreath": ["Orthodox Christmas", "Hanukkah", "Kwanzaa", "Orthodox Christmas Eve"],
             "christmas-candle": ["St. Nicholas Day"],
             "christmas-tree-topper": ["Epiphany"],
             "one-in-a-rudolph": ["Three Kings Day"],
@@ -139,21 +139,21 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 8,
+        "id": 8, #Rarity of answers could be improved
         "question": "Name something present in the Nativity scene",
-        "answers": ["Baby Jesus", "Mary", "Joseph", "A manger", "Shepherds", "Wise men"],
+        "answers": ["Jesus", "Baby Jesus", "Mary", "Joseph", "Manger", "Shepherds", "Wise men", "Angels", "Donkey", "Ox", "Camel", "Sheep", "Lambs", "Goats", "Gold", "Frankincense", "Myrrh", "Star of Bethlehem"],
         "answer_categories": {
-            "santa": ["Baby Jesus"],
+            "santa": ["Jesus", "Baby Jesus"],
             "christmas-tree": ["Mary"],
-            "christmas-wreath": ["Joseph"],
-            "christmas-candle": ["A manger"],
+            "christmas-wreath": ["Joseph", "Donkey", "Ox", "Camel", "Sheep", "Lambs", "Goats"],
+            "christmas-candle": ["Manger", "Gold", "Frankincense", "Myrrh", "Angels"],
             "christmas-tree-topper": ["Shepherds"],
-            "one-in-a-rudolph": ["Wise men"],
+            "one-in-a-rudolph": ["Star of Bethlehem"],
         },
         "points": 10,
     },
     {
-        "id": 9,
+        "id": 9, #Needs a lot more possible answers
         "question": "Name a Christmas food",
         "answers": ["Roast turkey", "Ham", "Stuffing", "Roast potatoes", "Mince pies", "Tamales"],
         "answer_categories": {
@@ -167,7 +167,7 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 10,
+        "id": 10, #Needs a lot more possible answers
         "question": "Name a Christmas tree decoration",
         "answers": ["Lights", "Ornament", "Star", "Tinsel", "Angel", "Popcorn garland"],
         "answer_categories": {
@@ -181,7 +181,7 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 11,
+        "id": 11, #Needs a lot more possible answers
         "question": "Name a character from Elf",
         "answers": ["Buddy", "Jovie", "Walter Hobbs", "Michael Hobbs", "Papa Elf", "Leon the Snowman"],
         "answer_categories": {
@@ -195,7 +195,7 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 12,
+        "id": 12, #Needs a lot more possible answers
         "question": "Name a character from The Grinch (any version)",
         "answers": ["The Grinch", "Max", "Cindy Lou Who", "Martha May Whovier", "Mayor Augustus MayWho", "Fred the reindeer"],
         "answer_categories": {
@@ -223,7 +223,7 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 14,
+        "id": 14, #Needs a lot more possible answers
         "question": "Name a Christmas drink",
         "answers": ["Eggnog", "Hot chocolate", "Apple cider", "Mulled wine", "Peppermint mocha", "Wassail"],
         "answer_categories": {
@@ -237,7 +237,7 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 15,
+        "id": 15, #Needs a lot more possible answers
         "question": "Name a Christmas decoration",
         "answers": ["Lights", "Wreath", "Garland", "Stocking", "Nativity scene", "Paper snowflake"],
         "answer_categories": {
