@@ -43,7 +43,10 @@ QUESTIONS = [
     {
         "id": 1, #Complete
         "question": "Name one of Santa's reindeer",
-        "answers": ["Dasher", "Dancer", "Prancer", "Vixen", "Comet", "Cupid", "Donner", "Blitzen", "Rudolph"],
+        "answers": [
+            "Dasher", "Dancer", "Prancer", "Vixen", "Comet", "Cupid", "Donner", "Blitzen", "Rudolph",
+            "Donder", "Dunder", "Blixem", "Olive", "Clarice",
+        ],
         "answer_categories": {
             "santa": ["Rudolph"],
             "christmas-tree": ["Dasher", "Dancer"],
@@ -55,9 +58,14 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 2, #Rarity of answers could be improved
+        "id": 2,
         "question": "Name something you leave out for Santa or St. Nicholas",
-        "answers": ["Cookies", "Milk", "Carrots", "Letter", "Mince pie", "Brandy", "Alcohol", "Shoes", "Porridge", "Biscuits"],
+        "answers": [
+            "Cookies", "Milk", "Carrots", "Letter", "Mince pie", "Brandy", "Alcohol", "Shoes", "Porridge", "Biscuits",
+            "Sherry", "Whiskey", "Beer", "Wine", "Guinness", "Rum", "Hot chocolate", "Cocoa", "Tea", "Coffee",
+            "Water", "Eggnog", "Hay", "Oats", "Apples", "Sugar cubes", "Cake", "Brownies", "Fruitcake", "Gingerbread",
+            "Candy canes", "Sandwich", "Cheese", "Sausage rolls", "Pie", "Pizza", "Thank-you note", "Wish list", "Boots",
+        ],
         "answer_categories": {
             "santa": ["Cookies", "Milk"],
             "christmas-tree": ["Carrots"],
@@ -69,9 +77,14 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 3, #Complete
+        "id": 3,
         "question": "Name a religion that does not celebrate Christmas",
-        "answers": ["Judaism", "Islam", "Buddhism", "Hinduism", "Sikhism", "Jehovah's Witnesses", "Jehovah's Witness", "Jainism"],
+        "answers": [
+            "Judaism", "Islam", "Buddhism", "Hinduism", "Sikhism", "Jehovah's Witnesses", "Jehovah's Witness", "Jainism",
+            "Zoroastrianism", "Baha'i Faith", "Shinto", "Taoism", "Confucianism", "Rastafari", "Wicca", "Satanism",
+            "Atheism", "Quakerism", "Christadelphians", "Hare Krishna", "Druze", "Yazidism", "Mandaeism",
+            "Samaritanism", "Falun Gong", "Tenrikyo", "Paganism",
+        ],
         "answer_categories": {
             "santa": ["Judaism"],
             "christmas-tree": ["Islam"],
@@ -83,9 +96,19 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 4, #Needs a lot more possible answers
+        "id": 4,
         "question": "Name a Christmas song",
-        "answers": ["Jingle Bells", "Silent Night", "We Wish You a Merry Christmas", "Deck the Halls", "O Holy Night", "Carol of the Bells"],
+        "answers": [
+            "Jingle Bells", "Silent Night", "We Wish You a Merry Christmas", "Deck the Halls", "O Holy Night", "Carol of the Bells",
+            "All I Want for Christmas Is You", "Rudolph the Red-Nosed Reindeer", "White Christmas", "Jingle Bell Rock",
+            "Last Christmas", "Let It Snow", "Santa Claus Is Comin' to Town", "Frosty the Snowman", "The Christmas Song",
+            "Rockin' Around the Christmas Tree", "Feliz Navidad", "Joy to the World", "Hark! The Herald Angels Sing",
+            "O Come All Ye Faithful", "Away in a Manger", "The First Noel", "O Christmas Tree", "The Little Drummer Boy",
+            "It's Beginning to Look a Lot Like Christmas", "Have Yourself a Merry Little Christmas", "Winter Wonderland",
+            "Sleigh Ride", "Blue Christmas", "Santa Baby", "Silver Bells", "Do They Know It's Christmas?",
+            "Wonderful Christmastime", "Run Rudolph Run", "I'll Be Home for Christmas", "A Holly Jolly Christmas",
+            "Fairytale of New York", "Mistletoe", "It's the Most Wonderful Time of the Year", "God Rest Ye Merry Gentlemen",
+        ],
         "answer_categories": {
             "santa": ["Jingle Bells"],
             "christmas-tree": ["Silent Night"],
@@ -97,9 +120,16 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 5, #Needs a lot more possible answers
+        "id": 5,
         "question": "Name a Christmas dessert",
-        "answers": ["Gingerbread", "Mince pie", "Christmas pudding", "Fruitcake", "Yule log", "Panettone"],
+        "answers": [
+            "Gingerbread", "Mince pie", "Christmas pudding", "Fruitcake", "Yule log", "Panettone",
+            "Sugar cookies", "Christmas cookies", "Gingerbread cookies", "Gingerbread house", "Peppermint bark", "Fudge",
+            "Pecan pie", "Pumpkin pie", "Apple pie", "Cheesecake", "Trifle", "Stollen", "Christmas cake", "Bûche de Noël",
+            "Lebkuchen", "Pfeffernüsse", "Shortbread", "Spritz cookies", "Snickerdoodles", "Thumbprint cookies",
+            "Rum balls", "Chocolate truffles", "Toffee", "Buckeyes", "Candy canes", "Cinnamon rolls", "Brownies",
+            "Red velvet cake", "Pavlova", "Turrón", "Polvorones", "Panforte", "Sweet potato pie", "Chocolate chip cookies",
+        ],
         "answer_categories": {
             "santa": ["Gingerbread"],
             "christmas-tree": ["Mince pie"],
@@ -111,9 +141,18 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 6, #Needs a lot more possible answers
+        "id": 6,
         "question": "Name a Christmas movie",
-        "answers": ["Home Alone", "Elf", "The Grinch", "A Christmas Story", "It's a Wonderful Life", "Klaus"],
+        "answers": [
+            "Home Alone", "Elf", "The Grinch", "A Christmas Story", "It's a Wonderful Life", "Klaus",
+            "Home Alone 2: Lost in New York", "The Polar Express", "Love Actually", "Miracle on 34th Street", "White Christmas",
+            "National Lampoon's Christmas Vacation", "The Santa Clause", "The Nightmare Before Christmas",
+            "A Charlie Brown Christmas", "Rudolph the Red-Nosed Reindeer", "Frosty the Snowman", "The Muppet Christmas Carol",
+            "A Christmas Carol", "Scrooged", "Die Hard", "Jingle All the Way", "Bad Santa", "The Holiday", "Fred Claus",
+            "Arthur Christmas", "Christmas with the Kranks", "The Family Stone", "Trading Places", "Gremlins", "Krampus",
+            "Mickey's Christmas Carol", "The Christmas Chronicles", "A Christmas Prince", "Last Christmas",
+            "Happiest Season", "Violent Night", "The Bishop's Wife", "Four Christmases",
+        ],
         "answer_categories": {
             "santa": ["Home Alone"],
             "christmas-tree": ["Elf"],
@@ -125,9 +164,15 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 7, #Rarity of answers could be improved
+        "id": 7, #List of answers needs to be checked and improved
         "question": "Name a Christmas-related holiday",
-        "answers": ["Christmas Eve", "Boxing Day", "St. Nicholas Day", "Epiphany", "Three Kings Day", "Orthodox Christmas", "Hanukkah", "Kwanzaa", "Orthodox Christmas Eve"],
+        "answers": [
+            "Christmas Eve", "Boxing Day", "St. Nicholas Day", "Epiphany", "Three Kings Day", "Orthodox Christmas", "Hanukkah", "Kwanzaa", "Orthodox Christmas Eve",
+            "Advent", "Yule", "Saturnalia",
+            "St. Stephen's Day", "Twelfth Night", "Las Posadas", "Nochebuena", "Festivus", "Krampusnacht",
+            "St. Lucia's Day", "Feast of the Holy Innocents", "Hogmanay", "Wren Day", "Dia de los Reyes",
+            "Sinterklaas", "Midwinter", "Dongzhi", "Feast of the Immaculate Conception",
+        ],
         "answer_categories": {
             "santa": ["Christmas Eve"],
             "christmas-tree": ["Boxing Day"],
@@ -139,9 +184,14 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 8, #Rarity of answers could be improved
+        "id": 8,
         "question": "Name something present in the Nativity scene",
-        "answers": ["Jesus", "Baby Jesus", "Mary", "Joseph", "Manger", "Shepherds", "Wise men", "Angels", "Donkey", "Ox", "Camel", "Sheep", "Lambs", "Goats", "Gold", "Frankincense", "Myrrh", "Star of Bethlehem"],
+        "answers": [
+            "Jesus", "Baby Jesus", "Mary", "Joseph", "Manger", "Shepherds", "Wise men", "Angels", "Donkey", "Ox", "Camel", "Sheep", "Lambs", "Goats", "Gold", "Frankincense", "Myrrh", "Star of Bethlehem",
+            "Stable", "Hay", "Straw", "Cow", "Cattle", "Magi", "Three Kings", "Three Wise Men", "Star", "Angel",
+            "Dove", "Chickens", "Innkeeper", "Crib", "Trough", "Cave",
+            "Shepherd's staff", "Gifts",
+        ],
         "answer_categories": {
             "santa": ["Jesus", "Baby Jesus"],
             "christmas-tree": ["Mary"],
@@ -153,9 +203,16 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 9, #Needs a lot more possible answers
+        "id": 9, #Need to trace ach answer back to an actual tradition, as rn there are likely too many
         "question": "Name a Christmas food",
-        "answers": ["Roast turkey", "Ham", "Stuffing", "Roast potatoes", "Mince pies", "Tamales"],
+        "answers": [
+            "Roast turkey", "Ham", "Stuffing", "Roast potatoes", "Mince pies",
+            "Turkey", "Roast beef", "Prime rib", "Goose", "Duck", "Cranberry sauce", "Gravy",
+            "Mashed potatoes", "Sweet potatoes", "Green bean casserole", "Yorkshire pudding", "Pigs in blankets",
+            "Christmas pudding", "Christmas cake", "Fruitcake", "Mac and cheese", "Dinner rolls", "Lasagna", "Bacalao",
+            "Lutefisk", "Pierogi", "Kutia", "Panettone", "Stollen", "Smoked salmon", "Prawn cocktail",
+            "Beef Wellington", "Parsnips", "Red cabbage", "Roasted chestnuts",
+        ],
         "answer_categories": {
             "santa": ["Roast turkey"],
             "christmas-tree": ["Ham"],
@@ -167,9 +224,16 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 10, #Needs a lot more possible answers
+        "id": 10, #Some answers could likely be collapsed into a single answer, such as "ornament"
         "question": "Name a Christmas tree decoration",
-        "answers": ["Lights", "Ornament", "Star", "Tinsel", "Angel", "Popcorn garland"],
+        "answers": [
+            "Lights", "Ornament", "Star", "Tinsel", "Angel", "Popcorn garland",
+            "Baubles", "Garland", "Ribbon", "Bows", "Candy canes", "Beads", "Bead garland", "Cranberry garland",
+            "Paper chains", "Snowflakes", "Icicles", "Pinecones", "Bells", "Glass balls", "Handmade ornaments",
+            "Photo ornaments", "Santa ornaments", "Gingerbread men", "Tree topper", "Candles", "Fairy lights",
+            "Flocking", "Fake snow", "Reindeer ornaments", "Nutcrackers", "Mini presents", "Christmas pickle",
+            "Birds", "Glitter", "Dried orange slices", "Wooden ornaments", "Snowmen", "Teddy bears",
+        ],
         "answer_categories": {
             "santa": ["Lights"],
             "christmas-tree": ["Ornament"],
@@ -181,9 +245,12 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 11, #Needs a lot more possible answers
+        "id": 11, #Need to check legitamcy of answers
         "question": "Name a character from Elf",
-        "answers": ["Buddy", "Jovie", "Walter Hobbs", "Michael Hobbs", "Papa Elf", "Leon the Snowman"],
+        "answers": [
+            "Buddy", "Jovie", "Walter Hobbs", "Michael Hobbs", "Papa Elf", "Leon the Snowman",
+            "Santa Claus", "Emily Hobbs", "Miles Finch", "Deb", "Eugene", "Mr. Greenway", "Mr. Narwhal", "Arctic Puffin",
+        ],
         "answer_categories": {
             "santa": ["Buddy"],
             "christmas-tree": ["Jovie"],
@@ -195,9 +262,12 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 12, #Needs a lot more possible answers
+        "id": 12, #Need to check legitamcy of answers
         "question": "Name a character from The Grinch (any version)",
-        "answers": ["The Grinch", "Max", "Cindy Lou Who", "Martha May Whovier", "Mayor Augustus MayWho", "Fred the reindeer"],
+        "answers": [
+            "The Grinch", "Max", "Cindy Lou Who", "Martha May Whovier", "Mayor Augustus MayWho", "Fred the reindeer",
+            "Betty Lou Who", "Lou Lou Who", "Whobris", "Donna Lou Who", "Mr. Bricklebaum", "Young Grinch", "Ted", "Groopert",
+        ],
         "answer_categories": {
             "santa": ["The Grinch"],
             "christmas-tree": ["Max"],
@@ -209,9 +279,15 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 13,
+        "id": 13, #Answers need to be gone through, casue rn there are specific toys instead of just "toys"
         "question": "Name something you find under a Christmas tree",
-        "answers": ["Presents", "A tree skirt", "Gift bags", "Boxes", "Wrapping paper", "A train set"],
+        "answers": [
+            "Presents", "A tree skirt", "Gift bags", "Boxes", "Wrapping paper", "A train set",
+            "Gifts", "Packages", "Wrapped gifts", "Bows", "Ribbons", "Toys", "Cat", "Dog", "Cookies", "Nutcracker",
+            "Candy canes", "Nativity scene", "Pine needles", "Tree stand", "Water", "Extension cord",
+            "Christmas village", "Fake snow", "Blanket", "Teddy bears", "Gift tags", "Envelopes", "Gift cards",
+            "Letters to Santa", "Slippers", "Ornaments", "Santa figurine",
+        ],
         "answer_categories": {
             "santa": ["Presents"],
             "christmas-tree": ["A tree skirt"],
@@ -223,9 +299,16 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 14, #Needs a lot more possible answers
+        "id": 14, #Need to check legitamcy of answers
         "question": "Name a Christmas drink",
-        "answers": ["Eggnog", "Hot chocolate", "Apple cider", "Mulled wine", "Peppermint mocha", "Wassail"],
+        "answers": [
+            "Eggnog", "Hot chocolate", "Apple cider", "Mulled wine", "Peppermint mocha", "Wassail",
+            "Hot cocoa", "Hot toddy", "Spiced cider", "Hot buttered rum", "Champagne", "Sherry", "Port", "Glühwein",
+            "Baileys", "Irish coffee", "Cranberry juice", "Cranberry spritzer", "Coquito", "Ponche navideño",
+            "Tom and Jerry", "Poinsettia cocktail", "Snowball", "Whiskey", "Brandy", "Rum punch", "Punch",
+            "Sparkling cider", "Gingerbread latte", "White Russian", "Candy cane martini", "Tea", "Spiced tea",
+            "Sangria", "Peppermint hot chocolate", "Eggnog latte", "Spiked eggnog", "Cider", "Mulled cider",
+        ],
         "answer_categories": {
             "santa": ["Eggnog"],
             "christmas-tree": ["Hot chocolate"],
@@ -237,9 +320,16 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 15, #Needs a lot more possible answers
+        "id": 15, #Could be made into one question w/ (#10) "Name a Christmas tree decoration"
         "question": "Name a Christmas decoration",
-        "answers": ["Lights", "Wreath", "Garland", "Stocking", "Nativity scene", "Paper snowflake"],
+        "answers": [
+            "Lights", "Wreath", "Garland", "Stocking", "Nativity scene", "Paper snowflake",
+            "Christmas tree", "Ornaments", "Tinsel", "Baubles", "Candles", "Candy canes", "Mistletoe", "Holly",
+            "Poinsettia", "Bells", "Bows", "Ribbon", "Snow globe", "Snowmen", "Santa figurines", "Inflatables",
+            "Yard lights", "Icicle lights", "Reindeer decorations", "Nutcrackers", "Advent calendar", "Advent wreath",
+            "Christmas village", "Tree skirt", "Angel", "Star", "Door hangers", "Banners", "Pinecones",
+            "Window clings", "Lawn decorations",
+        ],
         "answer_categories": {
             "santa": ["Lights"],
             "christmas-tree": ["Wreath"],
@@ -251,9 +341,16 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 16,
+        "id": 16, #Need to check legitamcy of answers
         "question": "Name a stocking stuffer",
-        "answers": ["Candy", "Socks", "Small toys", "Chocolate", "An orange", "Gift card"],
+        "answers": [
+            "Candy", "Socks", "Small toys", "Chocolate", "An orange", "Gift card",
+            "Candy canes", "Lip balm", "Gum", "Mints", "Nuts", "Walnuts", "Hand warmers", "Hot chocolate packets",
+            "Playing cards", "Puzzles", "Stickers", "Coloring books", "Crayons", "Toothbrush", "Hair ties",
+            "Bath bombs", "Nail polish", "Lotion", "Keychain", "Phone charger", "Earbuds", "Batteries", "Coal",
+            "Chocolate coins", "Money", "Scratch-off tickets", "Ornament", "Apple", "Tangerine", "Slime",
+            "Bouncy balls", "Trading cards",
+        ],
         "answer_categories": {
             "santa": ["Candy"],
             "christmas-tree": ["Socks"],
@@ -265,9 +362,14 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 17,
+        "id": 17, #Need to check legitamcy of answers -> Trace each back to a source
         "question": "Name a plant associated with Christmas",
-        "answers": ["Christmas tree", "Poinsettia", "Holly", "Mistletoe", "Ivy", "Amaryllis"],
+        "answers": [
+            "Christmas tree", "Poinsettia", "Holly", "Mistletoe", "Ivy", "Amaryllis",
+            "Pine tree", "Fir tree", "Spruce", "Evergreen", "Cedar", "Rosemary", "Christmas cactus", "Paperwhites",
+            "Cyclamen", "Christmas rose", "Cranberry", "Winterberry", "Laurel", "Boxwood", "Eucalyptus",
+            "Norfolk Island pine", "Frankincense", "Myrrh", "Cinnamon", "Juniper", "Pine", "Fir",
+        ],
         "answer_categories": {
             "santa": ["Christmas tree"],
             "christmas-tree": ["Poinsettia"],
@@ -279,9 +381,16 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 18,
+        "id": 18, #Duplicate question w/ (#9) "Name a Christmas food" --- IGNORE ---
         "question": "Name a popular Christmas food",
-        "answers": ["Turkey", "Ham", "Candy cane", "Gingerbread", "Christmas pudding", "Panettone"],
+        "answers": [
+            "Turkey", "Ham", "Candy cane", "Gingerbread", "Christmas pudding", "Panettone",
+            "Roast beef", "Prime rib", "Goose", "Stuffing", "Mashed potatoes", "Gravy", "Cranberry sauce", "Mince pies",
+            "Cookies", "Sugar cookies", "Fruitcake", "Stollen", "Yule log", "Green bean casserole", "Sweet potatoes",
+            "Brussels sprouts", "Roast potatoes", "Yorkshire pudding", "Pigs in blankets", "Eggnog", "Fudge",
+            "Peppermint bark", "Pumpkin pie", "Pecan pie", "Tamales", "Lasagna", "Lobster", "Smoked salmon",
+            "Chestnuts", "Gingerbread cookies", "Mac and cheese", "Casserole", "Chocolate",
+        ],
         "answer_categories": {
             "santa": ["Turkey"],
             "christmas-tree": ["Ham"],
@@ -293,9 +402,15 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 19,
+        "id": 19, #Answers could be hard to verify, this question could be scrapped and/or reworked -> "Name a category of gifts you receive @ Chistmas"
         "question": "Name a Christmas gift",
-        "answers": ["Toy", "Book", "Clothes", "Electronics", "Perfume", "Concert tickets"],
+        "answers": [
+            "Toy", "Book", "Clothes", "Electronics", "Perfume", "Concert tickets",
+            "Jewelry", "Watch", "Video games", "Gift card", "Cash", "Phone", "Tablet", "Laptop", "Headphones",
+            "Smartwatch", "Bike", "Sweater", "Socks", "Slippers", "Pajamas", "Scarf", "Gloves", "Candles", "Cologne",
+            "Makeup", "Skincare", "Board game", "Puzzle", "LEGO", "Doll", "Action figure", "Stuffed animal",
+            "Tools", "Cookware", "Coffee maker", "Wine", "Chocolate",
+        ],
         "answer_categories": {
             "santa": ["Toy"],
             "christmas-tree": ["Book"],
@@ -307,9 +422,15 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 20,
+        "id": 20, #Need to check legitamcy of answers -> Trace each back to a source
         "question": "Name a Christmas travel location",
-        "answers": ["North Pole", "New York City", "Lapland", "Bethlehem", "Rovaniemi", "Strasbourg Christmas market"],
+        "answers": [
+            "North Pole", "New York City", "Lapland", "Bethlehem", "Rovaniemi", "Strasbourg Christmas market",
+            "Santa Claus Village", "Vienna", "Prague", "Nuremberg", "Cologne", "Munich", "Salzburg", "Dresden",
+            "Copenhagen", "Tallinn", "Budapest", "Edinburgh", "London", "Paris", "Rome", "Vatican City", "Jerusalem",
+            "Quebec City", "Montreal", "Disney World", "Disneyland", "Aspen", "Vermont", "Colorado", "Alaska",
+            "Santa Claus, Indiana", "Chicago", "Gatlinburg", "Bavaria", "Switzerland", "Innsbruck", "Colmar", "Bruges",
+        ],
         "answer_categories": {
             "santa": ["North Pole"],
             "christmas-tree": ["New York City"],
@@ -321,9 +442,15 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 21,
+        "id": 21, #Need to basically create a bank of all countries that celebrate Christmas, then sort by rarity of how rare a country they are
         "question": "Name a country with unique Christmas traditions",
-        "answers": ["Mexico", "Japan", "Sweden", "Philippines", "Iceland", "Norway"],
+        "answers": [
+            "Mexico", "Japan", "Sweden", "Philippines", "Iceland", "Norway",
+            "Germany", "Austria", "Finland", "Denmark", "Netherlands", "Belgium", "France", "Italy", "Spain", "Portugal",
+            "Poland", "Ukraine", "Russia", "Czech Republic", "Hungary", "Greece", "Ireland", "England", "Scotland",
+            "Australia", "New Zealand", "South Africa", "Venezuela", "Guatemala", "Brazil", "Colombia", "Puerto Rico",
+            "Ethiopia", "Lebanon", "India", "South Korea", "China", "Canada", "United States",
+        ],
         "answer_categories": {
             "santa": ["Mexico"],
             "christmas-tree": ["Japan"],
@@ -335,9 +462,17 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 22,
+        "id": 22, #Question could be to vague -> Reworded to be more specific
         "question": "Name something people dislike about Christmas",
-        "answers": ["Crowded shops", "Spending money", "Holiday stress", "Travel", "Family arguments", "Post-Christmas cleanup"],
+        "answers": [
+            "Crowded shops", "Spending money", "Holiday stress", "Travel", "Family arguments", "Post-Christmas cleanup",
+            "Traffic", "Long lines", "Gift shopping", "Wrapping presents", "Taking down decorations", "Untangling lights",
+            "Cold weather", "Early darkness", "Debt", "Commercialism", "Christmas music", "Decorations too early",
+            "Cooking the meal", "Hosting", "Washing dishes", "In-laws", "Awkward family gatherings", "Loneliness",
+            "Missing loved ones", "Grief", "Pressure to be happy", "Fake cheer", "Cleaning up wrapping paper",
+            "Packaging waste", "Weight gain", "Overeating", "Hangovers", "Shipping delays", "Lost packages",
+            "Returning gifts", "Finding parking", "Buying gifts for everyone", "Unwanted gifts", "Seasonal depression",
+        ],
         "answer_categories": {
             "santa": ["Crowded shops"],
             "christmas-tree": ["Spending money"],
@@ -349,9 +484,15 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 23,
+        "id": 23, #Pretty easy, just got to go back to actual song and verify
         "question": "Name a gift from The 12 Days of Christmas",
-        "answers": ["A partridge in a pear tree", "Two turtle doves", "Three French hens", "Five gold rings", "Ten lords-a-leaping", "Seven swans-a-swimming"],
+        "answers": [
+            "A partridge in a pear tree", "Two turtle doves", "Three French hens", "Five gold rings", "Ten lords-a-leaping", "Seven swans-a-swimming",
+            "Four calling birds", "Six geese-a-laying", "Eight maids-a-milking", "Nine ladies dancing",
+            "Eleven pipers piping", "Twelve drummers drumming", "Four colly birds", "Five golden rings",
+            "A partridge", "Pear tree", "Turtle doves", "French hens", "Calling birds", "Gold rings", "Geese",
+            "Swans", "Maids", "Ladies", "Lords", "Pipers", "Drummers",
+        ],
         "answer_categories": {
             "santa": ["A partridge in a pear tree"],
             "christmas-tree": ["Two turtle doves"],
@@ -363,9 +504,15 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 24,
+        "id": 24, #Could have a lot of answers
         "question": "Name a winter activity",
-        "answers": ["Sledding", "Building a snowman", "Ice skating", "Skiing", "Snowboarding", "Ice fishing"],
+        "answers": [
+            "Sledding", "Building a snowman", "Ice skating", "Skiing", "Snowboarding", "Ice fishing",
+            "Snowball fight", "Making snow angels", "Snowshoeing", "Cross-country skiing", "Tobogganing", "Snow tubing",
+            "Ice hockey", "Curling", "Snowmobiling", "Dog sledding", "Ice climbing", "Sleigh ride", "Building a snow fort",
+            "Winter hiking", "Bonfire", "Christmas caroling", "Skating", "Downhill skiing", "Bobsledding", "Luge",
+            "Ski jumping", "Polar plunge", "Winter camping", "Ice sculpting", "Shoveling snow", "Drinking hot chocolate",
+        ],
         "answer_categories": {
             "santa": ["Sledding"],
             "christmas-tree": ["Building a snowman"],
@@ -377,9 +524,16 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 25,
+        "id": 25, #Good question w/ a manageable amount of answers
         "question": "Name an artist with a Christmas album",
-        "answers": ["Mariah Carey", "Bing Crosby", "Michael Bublé", "Elvis Presley", "Dolly Parton", "Ariana Grande"],
+        "answers": [
+            "Mariah Carey", "Bing Crosby", "Michael Bublé", "Elvis Presley", "Dolly Parton", "Ariana Grande",
+            "Frank Sinatra", "Nat King Cole", "Andy Williams", "Dean Martin", "Johnny Mathis", "Perry Como", "Burl Ives",
+            "Brenda Lee", "Justin Bieber", "Kelly Clarkson", "Pentatonix", "Celine Dion", "Josh Groban", "Carrie Underwood",
+            "Whitney Houston", "Barbra Streisand", "The Jackson 5", "The Carpenters", "Sia", "John Legend", "Gwen Stefani",
+            "Mannheim Steamroller", "Trans-Siberian Orchestra", "Andrea Bocelli", "Garth Brooks", "Willie Nelson",
+            "Amy Grant", "Bob Dylan", "Cher", "Barry Manilow", "Neil Diamond", "Idina Menzel", "Kenny Rogers", "Meghan Trainor",
+        ],
         "answer_categories": {
             "santa": ["Mariah Carey"],
             "christmas-tree": ["Bing Crosby"],
@@ -391,9 +545,17 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 26,
+        "id": 26, #Could have a lot of answers, but should be manageable
         "question": "Name a way Santa could get into your house",
-        "answers": ["Down the chimney", "Through the front door", "Through a window", "Through the fireplace", "With a magic key", "Through a secret passage"],
+        "answers": [
+            "Down the chimney", "Through the front door", "Through a window", "Through the fireplace", "With a magic key", "Through a secret passage",
+            "Magic", "Reindeer magic", "Teleportation", "Magic dust", "Through the garage", "Through the back door",
+            "Through the roof", "Through the attic", "Through a skylight", "Through the keyhole", "Through the pet door",
+            "Through the air vents", "Through the walls", "Shrinking down", "With a lockpick", "With a skeleton key",
+            "With a garage door opener", "Key under the doormat", "Through the basement window", "Through the mail slot",
+            "Through the dryer vent", "Through a trapdoor", "Elves let him in", "Rings the doorbell",
+            "Knocks on the door", "Using a ladder",
+        ],
         "answer_categories": {
             "santa": ["Down the chimney"],
             "christmas-tree": ["Through the front door"],
