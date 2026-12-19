@@ -80,7 +80,7 @@ QUESTIONS = [
         "id": 3,
         "question": "Name a religion that does not celebrate Christmas",
         "answers": [
-            "Judaism", "Islam", "Buddhism", "Hinduism", "Sikhism", "Jehovah's Witnesses", "Jehovah's Witness", "Jainism",
+            "Judaism", "Islam", "Buddhism", "Hinduism", "Sikhism", "Jehovah's Witness", "Jainism",
             "Zoroastrianism", "Baha'i Faith", "Shinto", "Taoism", "Confucianism", "Rastafari", "Wicca", "Satanism",
             "Atheism", "Quakerism", "Christadelphians", "Hare Krishna", "Druze", "Yazidism", "Mandaeism",
             "Samaritanism", "Falun Gong", "Tenrikyo", "Paganism",
@@ -91,7 +91,7 @@ QUESTIONS = [
             "christmas-wreath": ["Buddhism"],
             "christmas-candle": ["Hinduism"],
             "christmas-tree-topper": ["Sikhism", "Jainism"],
-            "one-in-a-rudolph": ["Jehovah's Witnesses", "Jehovah's Witness"],
+            "one-in-a-rudolph": ["Jehovah's Witness"],
         },
         "points": 10,
     },
@@ -210,7 +210,7 @@ QUESTIONS = [
             "Turkey", "Roast beef", "Prime rib", "Goose", "Duck", "Cranberry sauce", "Gravy",
             "Mashed potatoes", "Sweet potatoes", "Green bean casserole", "Yorkshire pudding", "Pigs in blankets",
             "Christmas pudding", "Christmas cake", "Fruitcake", "Mac and cheese", "Dinner rolls", "Lasagna", "Bacalao",
-            "Lutefisk", "Pierogi", "Kutia", "Panettone", "Stollen", "Smoked salmon", "Prawn cocktail",
+            "Lutefisk", "Pierogi", "Kutia", "Tamales", "Panettone", "Stollen", "Smoked salmon", "Prawn cocktail",
             "Beef Wellington", "Parsnips", "Red cabbage", "Roasted chestnuts",
         ],
         "answer_categories": {
@@ -487,9 +487,9 @@ QUESTIONS = [
         "id": 23, #Pretty easy, just got to go back to actual song and verify
         "question": "Name a gift from The 12 Days of Christmas",
         "answers": [
-            "A partridge in a pear tree", "Two turtle doves", "Three French hens", "Five gold rings", "Ten lords-a-leaping", "Seven swans-a-swimming",
-            "Four calling birds", "Six geese-a-laying", "Eight maids-a-milking", "Nine ladies dancing",
-            "Eleven pipers piping", "Twelve drummers drumming", "Four colly birds", "Five golden rings",
+            "A partridge in a pear tree", "Two turtle doves", "Three French hens", "Five gold rings / Five golden rings", "Ten lords-a-leaping", "Seven swans-a-swimming",
+            "Four calling birds / Four colly birds", "Six geese-a-laying", "Eight maids-a-milking", "Nine ladies dancing",
+            "Eleven pipers piping", "Twelve drummers drumming",
             "A partridge", "Pear tree", "Turtle doves", "French hens", "Calling birds", "Gold rings", "Geese",
             "Swans", "Maids", "Ladies", "Lords", "Pipers", "Drummers",
         ],
@@ -497,7 +497,7 @@ QUESTIONS = [
             "santa": ["A partridge in a pear tree"],
             "christmas-tree": ["Two turtle doves"],
             "christmas-wreath": ["Three French hens"],
-            "christmas-candle": ["Five gold rings"],
+            "christmas-candle": ["Five gold rings / Five golden rings"],
             "christmas-tree-topper": ["Ten lords-a-leaping"],
             "one-in-a-rudolph": ["Seven swans-a-swimming"],
         },
