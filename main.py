@@ -1,6 +1,11 @@
 # To run this game, open a terminal and run "ls", followed by "python3 export_game.py"
 # Then, open up Christmas-Krillion.html
 
+#To-Do:
+#Make sure that the Github Pages website actually reads every file, including html, python, and any other files
+#Assign a rarity to each question, or make it algorithmic: The first 10% answers listed are in tier 1, then the next 20% in tier 2, etc...
+#Go through every question and actually make sure the answers make sense
+
 import os
 import random
 
