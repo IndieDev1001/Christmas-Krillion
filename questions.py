@@ -2,7 +2,8 @@
 # Renumber questions, as some got deleted + 
 # Make a list of all the One-in-a-Krillions +
 # Add custom text for each of the one-in-a-rudolphs +
-# Fix any syntax issues
+# Fix any syntax issues +
+# Have AI think of nearly every other answer not already covered and just put it in the 60pt category
 
 ANSWER_CATEGORIES = [
     {
@@ -268,123 +269,132 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 13, #Answers need to be gone through, casue rn there are specific toys instead of just "toys"
+        "id": 13, #Complete
         "question": "Name something you find under a Christmas tree",
         "answers": [
-            "Presents", "A tree skirt", "Gift bags", "Boxes", "Wrapping paper", "A train set",
-            "Gifts", "Packages", "Wrapped gifts", "Bows", "Ribbons", "Toys", "Cat", "Dog", "Cookies", "Nutcracker",
-            "Candy canes", "Nativity scene", "Pine needles", "Tree stand", "Water", "Extension cord",
+            "Presents", "Tree skirt", "Gift", "Boxes", "Wrapping paper", "Lights", 
+            "Packages", "Wrapped gifts", "Bows", "Ribbons", "Toys", "Cat", "Dog", "Cookies", "Nutcracker",
+            "Candy canes", "Nativity scene", "Pine needles", "Tree stand", "Water", "Extension cord", "Pets"
             "Christmas village", "Fake snow", "Blanket", "Teddy bears", "Gift tags", "Envelopes", "Gift cards",
-            "Letters to Santa", "Slippers", "Ornaments", "Santa figurine",
+            "Letters", "Slippers", "Ornaments", "Santa figurine", "Branches",
         ],
         "answer_categories": {
-            "santa": ["Presents"],
-            "christmas-tree": ["A tree skirt"],
-            "christmas-wreath": ["Gift bags"],
-            "christmas-candle": ["Boxes"],
-            "christmas-tree-topper": ["Wrapping paper"],
-            "one-in-a-rudolph": ["A train set"],
+            "santa": ["Presents", "Gift", "Boxes", "Packages", "Wrapped gifts"],
+            "christmas-tree": ["Tree skirt"],
+            "christmas-wreath": ["Wrapping paper", "Bows", "Ribbons", "Toys", "Cat", "Dog", "Pine needles", "Tree stand", "Pets"],
+            "christmas-candle": [ "Cookies", "Nutcracker", "Candy canes", "Nativity scene", "Lights"],
+            "christmas-tree-topper": ["Water",  "Christmas village", "Fake snow", "Blanket", "Teddy bears", "Gift tags", "Envelopes", "Gift cards", "Letters", "Slippers", "Ornaments", "Santa figurine", "Branches"],
+            "one-in-a-rudolph": ["Extension cord"],
         },
         "points": 10,
     },
     {
-        "id": 14, #Need to check legitamcy of answers
+        "id": 14, #Complete
         "question": "Name a Christmas drink",
-        "answers": [
-            "Eggnog", "Hot chocolate", "Apple cider", "Mulled wine", "Peppermint mocha", "Wassail",
-            "Hot cocoa", "Hot toddy", "Spiced cider", "Hot buttered rum", "Champagne", "Sherry", "Port", "Glühwein",
-            "Baileys", "Irish coffee", "Cranberry juice", "Cranberry spritzer", "Coquito", "Ponche navideño",
-            "Tom and Jerry", "Poinsettia cocktail", "Snowball", "Whiskey", "Brandy", "Rum punch", "Punch",
-            "Sparkling cider", "Gingerbread latte", "White Russian", "Candy cane martini", "Tea", "Spiced tea",
-            "Sangria", "Peppermint hot chocolate", "Eggnog latte", "Spiked eggnog", "Cider", "Mulled cider",
+        "answers": [ 
+            "Eggnog", "Hot chocolate", "Apple cider", "Mulled wine", "Peppermint mocha", "Wassail", "Hot buttered rum", "Glühwein", "Coquito", "Ponche navideño", "Tom and Jerry", "Poinsettia cocktail", "Snowball", "Cranberry spritzer",
+            "Gingerbread latte", "Candy cane martini", "Peppermint hot chocolate", "Eggnog latte", "Spiked eggnog", "Mulled cider", "Spiced cider", "Sparkling cider", "Glögg", "Jouluglögi", "Rompope", "Ponche crema", "Sorrel drink",
+            "Christmas punch", "Christmas coffee", "Mexican hot chocolate", "Hot toddy", "Hot cranberry cider", "Spiced hot chocolate", "Rum eggnog", "Hot apple juice", "Sherry", "Champagne",  "Cocoa", "Tea", "Cider", "Whiskey", "Brandy",
         ],
         "answer_categories": {
-            "santa": ["Eggnog"],
-            "christmas-tree": ["Hot chocolate"],
-            "christmas-wreath": ["Apple cider"],
-            "christmas-candle": ["Mulled wine"],
-            "christmas-tree-topper": ["Peppermint mocha"],
-            "one-in-a-rudolph": ["Wassail"],
+            "santa": [ "Eggnog", "Hot chocolate"],
+            "christmas-tree": ["Champagne"],
+            "christmas-wreath": ["Christmas punch", "Christmas coffee", "Cocoa", "Tea", "Cider", "Whiskey", "Brandy"],
+            "christmas-candle": [ "Apple cider", "Mulled wine", "Peppermint mocha", "Wassail", "Hot buttered rum", "Glühwein", "Ponche navideño", "Tom and Jerry", "Poinsettia cocktail", "Snowball", "Cranberry spritzer",
+            "Gingerbread latte", "Candy cane martini"],
+            "christmas-tree-topper": ["Peppermint hot chocolate", "Eggnog latte", "Spiked eggnog", "Mulled cider", "Spiced cider", "Sparkling cider", "Glögg", "Jouluglögi", "Rompope", "Ponche crema", "Sorrel drink",
+            "Christmas punch", "Christmas coffee", "Mexican hot chocolate", "Hot toddy", "Hot cranberry cider", "Spiced hot chocolate", "Rum eggnog", "Hot apple juice", "Sherry"],
+            "one-in-a-rudolph": ["Coquito"],
         },
         "points": 10,
     },
     {
-        "id": 16, #Need to check legitamcy of answers
+        "id": 16, #Complete
         "question": "Name a stocking stuffer",
         "answers": [
-            "Candy", "Socks", "Toys", "Chocolate", "An orange", "Gift card",
-            "Candy canes", "Lip balm", "Gum", "Mints", "Nuts", "Walnuts", "Hand warmers", "Hot chocolate packets",
-            "Playing cards", "Puzzles", "Stickers", "Coloring books", "Crayons", "Toothbrush", "Hair ties",
-            "Bath bombs", "Nail polish", "Lotion", "Keychain", "Phone charger", "Earbuds", "Batteries", "Coal",
-            "Chocolate coins", "Money", "Scratch-off tickets", "Ornament", "Apple", "Tangerine", "Slime",
-            "Bouncy balls", "Trading cards", "Lottery tickets", "Snacks", "Toiletries", "Jewelry"
+            "Toothpaste", "Deodorant", "Hand sanitizer", "Pens", "Pencils", "Notebook", "Journal", "Bookmarks", "Erasers", "Markers", "Flashlight", "Gloves", "Mittens", "Scarf", "Hair clips",
+            "Hairbrush", "Nail file", "Soap", "Shampoo", "Face masks", "Stuffed animals", "Fidget toys", "Yo-yos", "Rubik's cube", "Small games", "Cookies", "Popcorn", "Beef jerky", "Tea bags",
+            "Hot sauce", "Fridge magnets", "Sunglasses", "Shoelaces", "Lottery tickets", "Scratch-Off tickets", "Candy", "Toys",
         ],
         "answer_categories": {
-            "santa": ["Candy"],
-            "christmas-tree": ["Socks"],
-            "christmas-wreath": ["Small toys"],
-            "christmas-candle": ["Chocolate"],
-            "christmas-tree-topper": ["An orange"],
-            "one-in-a-rudolph": ["Gift card"],
+            "santa": ["Toothpaste", "Deodorant", "Hand sanitizer", "Pens", "Pencils", "Candy"],
+            "christmas-tree": ["Notebook", "Journal", "Bookmarks", "Erasers", "Markers"],
+            "christmas-wreath": ["Flashlight", "Gloves", "Mittens", "Scarf", "Hair clips", "Stuffed animals", "Fidget toys", "Yo-yos", "Toys"],
+            "christmas-candle": ["Hairbrush", "Nail file", "Soap", "Shampoo", "Face masks"],
+            "christmas-tree-topper": ["Small games", "Cookies", "Popcorn", "Beef jerky", "Tea bags", "Hot sauce", "Fridge magnets", "Sunglasses", "Shoelaces", "Lottery tickets", "Scratch-Off tickets"],
+            "one-in-a-rudolph": ["Rubik's cube"],
         },
         "points": 10,
     },
     {
-        "id": 17, #Need to check legitamcy of answers -> Trace each back to a source
+        "id": 17, #Complete
         "question": "Name a plant associated with Christmas",
         "answers": [
-            "Christmas tree", "Poinsettia", "Holly", "Mistletoe", "Ivy", "Amaryllis",
+            "Christmas tree", "Poinsettia", "Holly", "Mistletoe", "Ivy", "Amaryllis", "Tree"
             "Pine tree", "Fir tree", "Spruce", "Evergreen", "Cedar", "Rosemary", "Christmas cactus", "Paperwhites",
             "Cyclamen", "Christmas rose", "Cranberry", "Winterberry", "Laurel", "Boxwood", "Eucalyptus",
-            "Norfolk Island pine", "Frankincense", "Myrrh", "Cinnamon", "Juniper", "Pine", "Fir",
+            "Norfolk Island pine", "Frankincense", "Myrrh", "Cinnamon", "Juniper", "Pine", "Fir", 
+            
+            "Azalea", "Kalanchoe", "Snowdrops", "Wintergreen", "Yew",
+            "Douglas fir", "Balsam fir",
+            "Gardenia", "Christmas fern",
+
+            "Yuletide camellia",
         ],
         "answer_categories": {
-            "santa": ["Christmas tree"],
-            "christmas-tree": ["Poinsettia"],
-            "christmas-wreath": ["Holly"],
-            "christmas-candle": ["Mistletoe"],
-            "christmas-tree-topper": ["Ivy"],
-            "one-in-a-rudolph": ["Amaryllis"],
+            "santa": ["Christmas tree", "Poinsettia", "Holly", "Mistletoe", "Tree"],
+            "christmas-tree": ["Ivy", "Amaryllis"],
+            "christmas-wreath": ["Pine tree", "Fir tree", "Spruce", "Evergreen", "Cedar", "Pine"],
+            "christmas-candle": ["Azalea", "Kalanchoe", "Snowdrops", "Wintergreen", "Yew", "Douglas fir", "Balsam fir", "Gardenia", "Christmas fern"],
+            "christmas-tree-topper": ["Rosemary", "Christmas cactus", "Paperwhites", "Cyclamen", "Christmas rose", "Cranberry", "Winterberry", "Laurel", "Boxwood", "Eucalyptus",
+            "Norfolk Island pine", "Frankincense", "Myrrh", "Cinnamon", "Juniper", "Fir"],
+            "one-in-a-rudolph": ["Yuletide camellia"],
         },
         "points": 10,
     },
     {
-        "id": 19, #Needs new answers
+        "id": 19, #Complete
         "question": "Name a category of gifts you receive at Christmas (Jewelry, for example)",
         "answers": [
-            "Toy", "Book", "Clothes", "Electronics", "Perfume", "Concert tickets",
-            "Jewelry", "Watch", "Video games", "Gift card", "Cash", "Phone", "Tablet", "Laptop", "Headphones",
-            "Smartwatch", "Bike", "Sweater", "Socks", "Slippers", "Pajamas", "Scarf", "Gloves", "Candles", "Cologne",
+            "Toys", "Books", "Clothes", "Electronics", "Perfume", "Tickets", "Technology"
+            "Jewelry", "Watch", "Video games", "Gift cards", "Cash", "Phone", "Tablet", "Laptop", "Headphones",
+            "Smartwatch", "Bike", "Sweater", "Socks", "Slippers", "Pajamas", "Candles", "Cologne",
             "Makeup", "Skincare", "Board game", "Puzzle", "LEGO", "Doll", "Action figure", "Stuffed animal",
-            "Tools", "Cookware", "Coffee maker", "Wine", "Chocolate",
+            "Tools", "Cookware", "Wine", "Chocolate", "Out on a Limb", "Clothing", "Alcohol", "Shoes", "Equipment", "Furniture",
+            "Instruments", "Plants", "Subscriptions", "Trips", "Travel", "Memberships", "Cameras", "Stocks", "Bonds",
         ],
         "answer_categories": {
-            "santa": ["Toy"],
-            "christmas-tree": ["Book"],
-            "christmas-wreath": ["Clothes"],
-            "christmas-candle": ["Electronics"],
-            "christmas-tree-topper": ["Perfume"],
-            "one-in-a-rudolph": ["Concert tickets"],
+            "santa": ["Toys", "Clothes", "Electronics", "Technology", "Clothing"],
+            "christmas-tree": ["Jewelry"],
+            "christmas-wreath": ["Perfume", "Tickets", "Watch", "Books", "Video games", "Gift cards", "Cash", "Phone", "Tablet", "Laptop", "Headphones", "Smartwatch", "Shoes", "Chocolate", "Furniture"],
+            "christmas-candle": ["Bike", "Sweater", "Socks", "Slippers", "Pajamas", "Candles", "Cologne", "Makeup", "Skincare", "Board game", "Puzzle", "LEGO", "Doll", "Action figure", "Stuffed animal", "Tools"],
+            "christmas-tree-topper": [ "Wine", "Out on a Limb", "Alcohol", "Equipment", "Instruments", "Plants", "Subscriptions", "Trips", "Travel", "Memberships", "Cameras", "Stocks", "Bonds"],
+            "one-in-a-rudolph": ["Cooking", "Cookware"],
         },
         "points": 10,
     },
     {
-        "id": 20, #Need to check legitamcy of answers -> Trace each back to a source
-        "question": "Name a Bucket-List Christmas travel destination",
+        "id": 20, #Complete
+        "question": "Name a Christmas travel destination in the United States (Say the town only)",
         "answers": [
-            "North Pole", "New York City", "Lapland", "Bethlehem", "Rovaniemi", "Strasbourg Christmas market",
-            "Santa Claus Village", "Vienna", "Prague", "Nuremberg", "Cologne", "Munich", "Salzburg", "Dresden",
-            "Copenhagen", "Tallinn", "Budapest", "Edinburgh", "London", "Paris", "Rome", "Vatican City", "Jerusalem",
-            "Quebec City", "Montreal", "Disney World", "Disneyland", "Aspen", "Vermont", "Colorado", "Alaska",
-            "Santa Claus, Indiana", "Chicago", "Gatlinburg", "Bavaria", "Switzerland", "Innsbruck", "Colmar", "Bruges",
-        ],
+            "New York City", "Chicago", "Boston", "Philadelphia", "Washington, D.C.",
+            "Nashville", "Branson", "Williamsburg", "St. Augustine", "Gatlinburg",
+            "Pigeon Forge", "Asheville", "Park City", "Vail", "Aspen",
+            "Jackson Hole", "Lake Placid", "Portland", "San Francisco", "Los Angeles",
+            "San Diego", "New Orleans", "Santa Fe", "Newport", "Charleston",
+            "Omaha", "Cleveland", "Dallas", "Orlando", "Key West",
+            "Solvang", "Helen", "Durango", "Frankenmuth", "Leavenworth",
+            "Bethlehem", "Santa Claus", "North Pole", "McAdenville", "Kennebunkport",
+            "Woodstock", "Mackinac Island",
+            "Miami",
+                ],
         "answer_categories": {
-            "santa": ["North Pole"],
-            "christmas-tree": ["New York City"],
-            "christmas-wreath": ["Lapland"],
-            "christmas-candle": ["Bethlehem"],
-            "christmas-tree-topper": ["Rovaniemi"],
-            "one-in-a-rudolph": ["Strasbourg Christmas market"],
+            "santa": ["New York City", "Miami", "Orlando", "Los Angeles", "San Diego", "Key West", "San Francisco"],
+            "christmas-tree": ["Chicago", "Boston", "Philadelphia", "Washington, D.C."],
+            "christmas-wreath": ["Nashville", "Branson", "Williamsburg", "St. Augustine", "Gatlinburg", "Pigeon Forge", "Asheville", "Park City", "Vail", "Aspen"],
+            "christmas-candle": ["Jackson Hole", "Lake Placid", "Portland", "New Orleans", "Santa Fe", "Newport", "Charleston", "Omaha", "Cleveland", "Dallas"],
+            "christmas-tree-topper": ["Solvang", "Helen", "Durango", "Frankenmuth", "Leavenworth", "Bethlehem", "Santa Claus", "McAdenville", "Kennebunkport", "Woodstock", "Mackinac Island"],
+            "one-in-a-rudolph": ["North Pole"],
         },
         "points": 10,
     },
@@ -412,28 +422,6 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 22, #Question could be to vague -> Reworded to be more specific
-        "question": "Name something people dislike about Christmas",
-        "answers": [
-            "Crowded shops", "Spending money", "Holiday stress", "Travel", "Family arguments", "Post-Christmas cleanup",
-            "Traffic", "Long lines", "Gift shopping", "Wrapping presents", "Taking down decorations", "Untangling lights",
-            "Cold weather", "Early darkness", "Debt", "Commercialism", "Christmas music", "Decorations too early",
-            "Cooking the meal", "Hosting", "Washing dishes", "In-laws", "Awkward family gatherings", "Loneliness",
-            "Missing loved ones", "Grief", "Pressure to be happy", "Fake cheer", "Cleaning up wrapping paper",
-            "Packaging waste", "Weight gain", "Overeating", "Hangovers", "Shipping delays", "Lost packages", "Stress"
-            "Returning gifts", "Finding parking", "Buying gifts for everyone", "Unwanted gifts", "Seasonal depression",
-        ],
-        "answer_categories": {
-            "santa": ["Crowded shops"],
-            "christmas-tree": ["Spending money"],
-            "christmas-wreath": ["Holiday stress"],
-            "christmas-candle": ["Travel"],
-            "christmas-tree-topper": ["Family arguments"],
-            "one-in-a-rudolph": ["Post-Christmas cleanup"],
-        },
-        "points": 10,
-    },
-    {
         "id": 23, #Complete
         "question": "Name a gift from The 12 Days of Christmas",
         "answers": [
@@ -450,26 +438,6 @@ QUESTIONS = [
             "christmas-candle": ["Four calling birds", "Four colly birds", "Calling birds", "Six geese-a-laying", "Geese", "Eight maids-a-milking", "Maids", "Eleven pipers piping", "Pipers", "Seven swans-a-swimming", "Swans"],
             "christmas-tree-topper": ["Twelve drummers drumming", "Drummers", "Ten lords-a-leaping", "Lords"],
             "one-in-a-rudolph": ["Nine ladies dancing", "Ladies", "Dancers"],
-        },
-        "points": 10,
-    },
-    {
-        "id": 24, #Could have a lot of answers
-        "question": "Name a winter activity",
-        "answers": [
-            "Sledding", "Building a snowman", "Ice skating", "Skiing", "Snowboarding", "Ice fishing",
-            "Snowball fight", "Making snow angels", "Snowshoeing", "Cross-country skiing", "Tobogganing", "Snow tubing",
-            "Ice hockey", "Curling", "Snowmobiling", "Dog sledding", "Ice climbing", "Sleigh ride", "Building a snow fort",
-            "Winter hiking", "Bonfire", "Christmas caroling", "Skating", "Downhill skiing", "Bobsledding", "Luge",
-            "Ski jumping", "Polar plunge", "Winter camping", "Ice sculpting", "Shoveling snow", "Drinking hot chocolate",
-        ],
-        "answer_categories": {
-            "santa": ["Sledding"],
-            "christmas-tree": ["Building a snowman"],
-            "christmas-wreath": ["Ice skating"],
-            "christmas-candle": ["Skiing"],
-            "christmas-tree-topper": ["Snowboarding"],
-            "one-in-a-rudolph": ["Ice fishing"],
         },
         "points": 10,
     },
@@ -493,28 +461,6 @@ QUESTIONS = [
             "christmas-tree-topper": ["Michael Bublé", "Elvis Presley", "The Chipmunks", "Andy Williams", "Dean Martin", "Johnny Mathis", "Perry Como", "Burl Ives", "Brenda Lee", "Pentatonix", "Celine Dion", "Josh Groban", "Carrie Underwood", "Whitney Houston", "Barbra Streisand"
                                       "The Carpenters", "Sia", "John Legend", "Gwen Stefani", "Mannheim Steamroller", "Trans-Siberian Orchestra", "Andrea Bocelli", "Garth Brooks", "Willie Nelson", "Amy Grant", "Cher", "Barry Manilow", "Idina Menzel", "Kenny Rogers", "Meghan Trainor", "Stevie Wonder", "Diana Ross", "The Everly Brothers"],
             "one-in-a-rudolph": ["The Jackson 5"],
-        },
-        "points": 10,
-    },
-    {
-        "id": 26, #Could have a lot of answers, but should be manageable
-        "question": "Name a way Santa could get into your house",
-        "answers": [
-            "Down the chimney", "Through the front door", "Through a window", "Through the fireplace", "With a magic key", "Through a secret passage",
-            "Magic", "Reindeer magic", "Teleportation", "Magic dust", "Through the garage", "Through the back door",
-            "Through the roof", "Through the attic", "Through a skylight", "Through the keyhole", "Through the pet door",
-            "Through the air vents", "Through the walls", "Shrinking down", "With a lockpick", "With a skeleton key",
-            "With a garage door opener", "Key under the doormat", "Through the basement window", "Through the mail slot",
-            "Through the dryer vent", "Through a trapdoor", "Elves let him in", "Rings the doorbell",
-            "Knocks on the door", "Using a ladder",
-        ],
-        "answer_categories": {
-            "santa": ["Down the chimney"],
-            "christmas-tree": ["Through the front door"],
-            "christmas-wreath": ["Through a window"],
-            "christmas-candle": ["Through the fireplace"],
-            "christmas-tree-topper": ["With a magic key"],
-            "one-in-a-rudolph": ["Through a secret passage"],
         },
         "points": 10,
     },
