@@ -55,6 +55,23 @@ class ExportGameTests(unittest.TestCase):
             ),
         )
 
+    def test_exports_per_answer_message_for_answer_categories(self):
+        question = {
+            "id": 1,
+            "question": "Name one of Santa's reindeer",
+            "points": 10,
+            "answers": ["Cupid"],
+            "answer_categories": {"one-in-a-rudolph": ["Cupid"]},
+            "answer_messages": {"Cupid": "A custom Cupid fact."},
+        }
+
+        pack = build_pack([question])
+
+        self.assertEqual(
+            pack["questions"][0]["answers"][0]["message"],
+            "A custom Cupid fact.",
+        )
+
     def test_rejects_answer_assigned_to_unknown_category(self):
         question = {
             "id": 1,

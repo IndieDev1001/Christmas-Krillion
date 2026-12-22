@@ -156,6 +156,21 @@ def build_pack(
                         )
                     answer_category_by_text[answer] = category_id
 
+        raw_answer_messages = question.get("answer_messages", {})
+        if not isinstance(raw_answer_messages, dict):
+            raise ValueError(f"Question {qid}: answer_messages must map answer text to messages.")
+        answer_messages = {}
+        for answer, message in raw_answer_messages.items():
+            if answer not in raw_answers:
+                raise ValueError(
+                    f"Question {qid}: message answer {answer!r} is not in answers."
+                )
+            if not isinstance(message, str) or len(message.strip()) > 160:
+                raise ValueError(
+                    f"Question {qid}: answer messages must be text up to 160 characters."
+                )
+            answer_messages[answer] = message.strip()
+
         accepted = []
         seen = set()
         for raw_answer in raw_answers:
@@ -187,6 +202,7 @@ def build_pack(
                         else f"points-{question['points']}"
                     ),
                     "aliases": aliases,
+                    "message": answer_messages.get(raw_answer, ""),
                 }
             )
 

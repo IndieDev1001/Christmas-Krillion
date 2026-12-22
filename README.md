@@ -14,6 +14,26 @@ Portable HTML exports include the editor and remain editable after sharing. Acce
 
 The offline export carries the questions, explicit accepted-answer variants, and point values from Python. Since a browser cannot execute this repository's Python matcher from a standalone file, answer checking in the exported HTML uses the game's built-in JavaScript matching (exact answers/aliases with typo suggestions). The exporter rejects question types or grading options it cannot faithfully represent rather than silently dropping them.
 
+## GitHub Pages
+
+GitHub Pages hosts the static browser game. It cannot run `main.py`, `uvicorn`, or the
+FastAPI server.
+
+The Pages workflow:
+
+1. Runs `test_export_game.py`.
+2. Imports `questions.py` and `answer_matcher.py` through `export_game.py`.
+3. Embeds the question bank into `Deep-Dive.html`.
+4. Writes the result to `index.html` for the Pages entry point.
+
+After pushing to `main`, open **Repository Settings → Pages** and set **Source** to
+**GitHub Actions**. The workflow deploys the generated `index.html` at the repository's
+Pages URL.
+
+For a live Pages game, edit `questions.py`, commit and push it, and let the workflow
+rebuild the site. The standalone `Christmas-Krillion.html` is an optional portable copy;
+it is not needed for GitHub Pages.
+
 ## Optional API
 
 The FastAPI backend is separate from the shareable HTML. To run it locally:
