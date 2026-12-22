@@ -1,11 +1,27 @@
 import json
+import re
 import unittest
 
-from export_game import build_pack, render_html
+from export_game import TEMPLATE_PATH, build_pack, render_html
 from questions import QUESTIONS
 
 
 class ExportGameTests(unittest.TestCase):
+    def test_index_template_builds_a_pages_entry_with_current_questions(self):
+        self.assertEqual(TEMPLATE_PATH.name, "index.html")
+        pack = build_pack(QUESTIONS)
+        template = TEMPLATE_PATH.read_text(encoding="utf-8")
+
+        html = render_html(template, pack)
+        match = re.search(
+            r'<script id="embedded-pack" type="application/json">(.*?)</script>',
+            html,
+            re.DOTALL,
+        )
+
+        self.assertIsNotNone(match)
+        self.assertEqual(json.loads(match.group(1)), pack)
+
     def test_python_questions_and_points_are_in_exported_pack(self):
         pack = build_pack(QUESTIONS)
 
