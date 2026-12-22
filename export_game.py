@@ -1,4 +1,4 @@
-"""Build a self-contained, offline HTML game from the Python question bank."""
+"""Build the static GitHub Pages game from the Python question bank."""
 
 from __future__ import annotations
 
@@ -14,8 +14,8 @@ from questions import ANSWER_CATEGORIES, DEFAULT_ANSWER_CATEGORY, QUESTIONS
 
 
 ROOT = Path(__file__).resolve().parent
-TEMPLATE_PATH = ROOT / "Deep-Dive.html"
-DEFAULT_OUTPUT_PATH = ROOT / "Christmas-Krillion.html"
+TEMPLATE_PATH = ROOT / "index.html"
+DEFAULT_OUTPUT_PATH = TEMPLATE_PATH
 EMBEDDED_PACK = re.compile(
     r'(<script id="embedded-pack" type="application/json">)'
     r"[\s\S]*?(</script>)"
@@ -235,22 +235,22 @@ def render_html(template: str, pack: dict[str, Any]) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Export the Python question bank as a single-file offline HTML game."
+        description="Build the static HTML game from the Python question bank."
     )
     parser.add_argument(
         "-o",
         "--output",
         type=Path,
         default=DEFAULT_OUTPUT_PATH,
-        help="output HTML path (default: Christmas-Krillion.html)",
+        help="output HTML path (default: index.html)",
     )
     args = parser.parse_args()
 
     pack = build_pack(QUESTIONS)
     html = render_html(TEMPLATE_PATH.read_text(encoding="utf-8"), pack)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(html, encoding="utf-8")
     print(f"Created {args.output.resolve()}")
-    print("Share this HTML file; players can open it offline without Python or a server.")
 
 
 if __name__ == "__main__":
