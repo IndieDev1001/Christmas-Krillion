@@ -1,9 +1,27 @@
-#Once finsihed, use AI to go back and make sure every answers is used exactly once + 
-# Renumber questions, as some got deleted + 
-# Make a list of all the One-in-a-Krillions +
-# Add custom text for each of the one-in-a-rudolphs +
-# Fix any syntax issues +
-# Have AI think of nearly every other answer not already covered and just put it in the 60pt category
+# One-in-a-Rudolph answers:
+# Q1: Cupid
+# Q2: Mince pie
+# Q3: Scientology
+# Q4: Happy Xmas, War is Over
+# Q5: Rum cake
+# Q6: The Star
+# Q7: Saturnalia
+# Q8: Heavenly Host
+# Q9: Christmas Pickle
+# Q10: Mr. Narwhal
+# Q11: Axl
+# Q12: Extension cord
+# Q13: Coquito
+# Q14: Rubik's cube
+# Q15: Yuletide camellia
+# Q16: Cookware
+# Q17: North Pole
+# Q18: Iceland
+# Q19: Nine ladies dancing, Ladies, Dancers
+# Q20: The Jackson 5
+
+# Optional per-answer fact:
+# "answer_messages": {"Answer text": "Custom fact shown for that answer"},
 
 ANSWER_CATEGORIES = [
     {
@@ -58,10 +76,13 @@ QUESTIONS = [
             "christmas-tree": ["Dasher", "Dancer"],
             "christmas-wreath": ["Prancer", "Donner"],
             "christmas-candle": ["Blitzen", "Comet"],
-            "christmas-tree-topper": ["Cupid"],
-            "one-in-a-rudolph": ["Vixen"],
+            "christmas-tree-topper": ["Vixen"],
+            "one-in-a-rudolph": ["Cupid"],
         },
         "points": 10,
+        "answer_messages": {
+            "Cupid": "Congratulations on the One-in-a-Rudolph"
+        },
     },
     {
         "id": 2, #Complete
@@ -96,7 +117,7 @@ QUESTIONS = [
             "christmas-tree": ["Islam", "Paganism", "Atheism"],
             "christmas-wreath": ["Buddhism"],
             "christmas-candle": ["Hinduism"],
-            "christmas-tree-topper": ["Sikhism", "Jainism", "Zoroastrianism", "Baha'i Faith", "Shinto", "Taoism", "Confucianism", "Rastafari", "Wicca", "Satanism", "Atheism", "Quakerism", "Christadelphians", "Hare Krishna", "Druze", "Yazidism", "Mandaeism", "Samaritanism", "Falun Gong", "Tenrikyo"],
+            "christmas-tree-topper": ["Sikhism", "Jainism", "Zoroastrianism", "Baha'i Faith", "Shinto", "Taoism", "Confucianism", "Rastafari", "Wicca", "Satanism", "Quakerism", "Christadelphians", "Hare Krishna", "Druze", "Yazidism", "Mandaeism", "Samaritanism", "Falun Gong", "Tenrikyo"],
             "one-in-a-rudolph": ["Scientology"],
         },
         "points": 10,
@@ -118,12 +139,12 @@ QUESTIONS = [
             "Little Town of Bethlehem", "What Child Is This?", "Santa Tell Me", "Mary, Did You Know", "Grandma got Ran Over By a Reindeer",
         ],
         "answer_categories": {
-            "santa": ["Jingle Bells", "Silent Night", "We Wish You a Merry Christmas", "Deck the Halls", "O Holy Night", "All I want for Christmas is You",
+            "santa": ["Jingle Bells", "Silent Night", "We Wish You a Merry Christmas", "Deck the Halls", "O Holy Night", "All I Want for Christmas Is You",
                       "Rudolph the Red-Nosed Reindeer", "White Christmas", "Jingle Bell Rock", "Last Christmas", "Let It Snow", "Santa Claus Is Comin' to Town"],
             "christmas-tree": ["Feliz Navidad"],
             "christmas-wreath": ["Joy to the World", "Hark! The Herald Angels Sing", "O Come All Ye Faithful", "Away in a Manger", "The First Noel", "O Christmas Tree"],
             "christmas-candle": ["Carol of the Bells", "The Little Drummer Boy", "It's Beginning to Look a Lot Like Christmas", "Have Yourself a Merry Little Christmas"],
-            "christmas-tree-topper": ["Winter Wonderland", "Sleigh Ride", "Blue Christmas", "Santa Baby", "Silver Bells", "Do They Know It's Christmas?", "Wonderful Christmastime", "Run Rudolph Run", "I'll Be Home for Christmas", "A Holly Jolly Christmas", "Fairytale of New York", "Mistletoe", "It's the Most Wonderful Time of the Year", "God Rest Ye Merry Gentlemen", "O Come, O Come, Emmanuel", "You're a Mean One, Mr. Grinch", "The Twelve Days of Christmas", "Angels We Have Heard on High", "We Three Kings", "Little Town of Bethlehem", "What Child Is This?", "Santa Tell Me", "Mary, Did You Know", "Grandma Got Ran Over By a Reindeer"],
+            "christmas-tree-topper": ["Frosty the Snowman", "The Christmas Song", "Rockin' Around the Christmas Tree", "Winter Wonderland", "Sleigh Ride", "Blue Christmas", "Santa Baby", "Silver Bells", "Do They Know It's Christmas?", "Wonderful Christmastime", "Run Rudolph Run", "I'll Be Home for Christmas", "A Holly Jolly Christmas", "Fairytale of New York", "Mistletoe", "It's the Most Wonderful Time of the Year", "God Rest Ye Merry Gentlemen", "O Come, O Come, Emmanuel", "You're a Mean One, Mr. Grinch", "The Twelve Days of Christmas", "Angels We Have Heard on High", "We Three Kings", "Little Town of Bethlehem", "What Child Is This?", "Santa Tell Me", "Mary, Did You Know", "Grandma got Ran Over By a Reindeer"],
             "one-in-a-rudolph": ["Happy Xmas", "War is Over"],
         },
         "points": 10,
@@ -132,7 +153,7 @@ QUESTIONS = [
         "id": 5, #Complete
         "question": "Name a Christmas dessert",
         "answers": [
-            "Gingerbread", "Pudding", "Fruitcake", "Yule log", "Panettone", "Pie"
+            "Gingerbread", "Pudding", "Fruitcake", "Yule log", "Panettone", "Pie",
             "Peppermint bark", "Fudge", "Cookies", "Cheesecake", "Trifle", "Stollen", "Bûche de Noël",
             "Lebkuchen", "Pfefernusse", "Shortbread", "Snickerdoodles",
             "Rum balls", "Chocolate truffles", "Toffee", "Buckeyes", "Candy canes", "Cinnamon rolls", "Brownies",
@@ -143,7 +164,7 @@ QUESTIONS = [
             "christmas-tree": ["Pudding", "Brownies"],
             "christmas-wreath": ["Fruitcake", "Cheesecake", "Red velvet cake"],
             "christmas-candle": ["Yule log", "Peppermint bark", "Fudge", "Shortbread", "Cinnamon rolls", "Candy canes"],
-            "christmas-tree-topper": ["Panettone", "Trifle", "Stollen", "Buche de Noel", "Lebkuchen", "Pfefernusse", "Snickerdoodles", "Rum balls", "Chocolate Truffles", "Toffee, Buckeyes", "Pavlova", "Turron", "Polvorones", "Panforte"],
+            "christmas-tree-topper": ["Panettone", "Trifle", "Stollen", "Bûche de Noël", "Lebkuchen", "Pfefernusse", "Snickerdoodles", "Rum balls", "Chocolate truffles", "Toffee", "Buckeyes", "Pavlova", "Turrón", "Polvorones", "Panforte"],
             "one-in-a-rudolph": ["Rum cake"],
         },
         "points": 10,
@@ -164,8 +185,8 @@ QUESTIONS = [
         "answer_categories": {
             "santa": ["Elf", "The Grinch", "Grinch", "Charlie Brown Christmas", "Frosty the Snowman", "Rudolph the Red-Nosed Reindeer"],
             "christmas-tree": ["Home Alone", "Home Alone 2", "Die Hard"],
-            "christmas-wreath": ["Polar Express", "It's a Wonderful Life", "Klaus", "Love Actually", "A Christmas Story", "Miracle on 34th Street"],
-            "christmas-candle": ["White Christmas", "National Lampoon's Christmas Vacation", "The Santa Clause", "The Nightmare Before Christmas", "A Christmas Carol", "Scrooged"],
+            "christmas-wreath": ["The Polar Express", "It's a Wonderful Life", "Klaus", "Love Actually", "A Christmas Story", "Miracle on 34th Street"],
+            "christmas-candle": ["White Christmas", "National Lampoon's Christmas Vacation", "The Santa Clause", "The Nightmare Before Christmas", "The Muppet Christmas Carol", "A Christmas Carol", "Scrooged"],
             "christmas-tree-topper": ["Jingle All the Way", "Bad Santa", "The Holiday", "Fred Claus", "Arthur Christmas", "Christmas with the Kranks", "The Family Stone", "Trading Places", "Gremlins", "Krampus", "Mickey's Christmas Carol", "The Christmas Chronicles", "A Christmas Prince", "Last Christmas", "Happiest Season", "Violent Night", "The Bishop's Wife", "Four Christmases"],
             "one-in-a-rudolph": ["The Star"],
         },
@@ -197,21 +218,21 @@ QUESTIONS = [
         "answers": [
             "Jesus", "Baby Jesus", "Mary", "Joseph", "Manger", "Shepherds", "Wise men", "Angels", "Donkey", "Ox", "Camel", "Sheep", "Lambs", "Goats", "Gold", "Frankincense", "Myrrh", "Star of Bethlehem",
             "Stable", "Hay", "Straw", "Cow", "Cattle", "Magi", "Three Kings", "Three Wise Men", "Star", "Angel",
-            "Crib", "Trough", "Heavenly Host"
+            "Crib", "Trough", "Heavenly Host",
             "Shepherd's staff", "Gifts",
         ],
         "answer_categories": {
             "santa": ["Jesus", "Baby Jesus", "Mary", "Joseph"],
-            "christmas-tree": ["Manger", "Shepherds", "Wise men", "Three kings", "Three Wise Men", "Angels"],
-            "christmas-wreath": ["Donkey", "Ox", "Camel", "Sheep", "Lambs", "Goats", "Star of Bethlehem", "Star"],
-            "christmas-candle": ["Gold", "Frankincense", "Myrrh", "Gift"],
+            "christmas-tree": ["Manger", "Shepherds", "Wise men", "Three Kings", "Three Wise Men", "Angels"],
+            "christmas-wreath": ["Donkey", "Ox", "Camel", "Sheep", "Lambs", "Goats", "Star of Bethlehem", "Star", "Angel"],
+            "christmas-candle": ["Gold", "Frankincense", "Myrrh", "Gifts"],
             "christmas-tree-topper": ["Stable", "Hay", "Straw", "Cow", "Cattle", "Magi", "Crib", "Trough", "Shepherd's staff"],
             "one-in-a-rudolph": ["Heavenly Host"],
         },
         "points": 10,
     },
     {
-        "id": 10, #Complete
+        "id": 9,
         "question": "Name a Christmas tree decoration",
         "answers": [
             "Lights", "Ornaments", "Star", "Tinsel", "Angel",
@@ -227,30 +248,30 @@ QUESTIONS = [
             "christmas-wreath": ["Tinsel", "Angel", "Baubles"],
             "christmas-candle": ["Ribbon", "Bows", "Candy canes", "Beads", "Paper chains", "Snowflakes", "Icicles", "Pinecones", "Bells", "Glass balls", "Gingerbread men", "Tree topper", "Candles", "Lanturns"],
             "christmas-tree-topper": ["Flocking", "Fake snow", "Nutcrackers", "Mini presents", "Birds", "Glitter", "Dried orange slices", "Snowmen", "Teddy bears"],
-            "one-in-a-rudolph": ["Christmas Pickle"],
+            "one-in-a-rudolph": ["Christmas pickle"],
         },
         "points": 10,
     },
     {
-        "id": 11, #Complete
+        "id": 10,
         "question": "Name a character from Elf",
         "answers": [
             "Buddy", "Jovie", "Walter Hobbs", "Michael Hobbs", "Emily Hobbs", "Papa Elf", "Ming Ming", "Pom Pom", "Foom Foom", "Leon the Snowman",
-            "Santa Claus", "Miles Finch", "Deb", "Eugene", "Mr. Greenway", "Mr. Narwhal", "Arctic Puffin", "Polar Bear", "baby Walrus", "Elf Teacher", "Cobbler Elf"
-            "Miles Finch", "Gimbels Manager", "Gimbels Santa", "Doctor", "Perfume Clerk", "Mr. Greenway", "Elves"
+            "Santa Claus", "Miles Finch", "Deb", "Eugene", "Mr. Greenway", "Mr. Narwhal", "Arctic Puffin", "Polar Bear", "baby Walrus", "Elf Teacher", "Cobbler Elf",
+            "Gimbels Manager", "Gimbels Santa", "Doctor", "Perfume Clerk", "Elves",
         ],
         "answer_categories": {
             "santa": ["Buddy", "Jovie", "Santa Claus"],
             "christmas-tree": ["Elves"],
             "christmas-wreath": ["Walter Hobbs", "Michael Hobbs", "Emily Hobbs", "Papa Elf"],
             "christmas-candle": ["Ming Ming", "Pom Pom", "Foom Foom", "Leon the Snowman", "Miles Finch", "Deb", "Eugene"],
-            "christmas-tree-topper": ["Arctic Puffin", "Polar Bear", "baby Walrus", "Elf Teacher", "Cobbler Elf", "Miles Finch", "Gimbels Manager", "Gimbels Santa", "Doctor", "Perfume Clerk", "Mr. Greenway"],
+            "christmas-tree-topper": ["Arctic Puffin", "Polar Bear", "baby Walrus", "Elf Teacher", "Cobbler Elf", "Gimbels Manager", "Gimbels Santa", "Doctor", "Perfume Clerk", "Mr. Greenway"],
             "one-in-a-rudolph": ["Mr. Narwhal"],
         },
         "points": 10,
     },
     {
-        "id": 12, #Complete
+        "id": 11,
         "question": "Name a character from The Grinch (any version + Don't add Who onto the end of answers)",
         "answers": [
             "The Grinch", "Grinch", "Max", "Cindy Lou", "Martha May Whovier", "Mayor Augustus MayWho", "Fred",
@@ -269,12 +290,12 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 13, #Complete
+        "id": 12,
         "question": "Name something you find under a Christmas tree",
         "answers": [
             "Presents", "Tree skirt", "Gift", "Boxes", "Wrapping paper", "Lights", 
             "Packages", "Wrapped gifts", "Bows", "Ribbons", "Toys", "Cat", "Dog", "Cookies", "Nutcracker",
-            "Candy canes", "Nativity scene", "Pine needles", "Tree stand", "Water", "Extension cord", "Pets"
+            "Candy canes", "Nativity scene", "Pine needles", "Tree stand", "Water", "Extension cord", "Pets",
             "Christmas village", "Fake snow", "Blanket", "Teddy bears", "Gift tags", "Envelopes", "Gift cards",
             "Letters", "Slippers", "Ornaments", "Santa figurine", "Branches",
         ],
@@ -289,7 +310,7 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 14, #Complete
+        "id": 13,
         "question": "Name a Christmas drink",
         "answers": [ 
             "Eggnog", "Hot chocolate", "Apple cider", "Mulled wine", "Peppermint mocha", "Wassail", "Hot buttered rum", "Glühwein", "Coquito", "Ponche navideño", "Tom and Jerry", "Poinsettia cocktail", "Snowball", "Cranberry spritzer",
@@ -299,7 +320,7 @@ QUESTIONS = [
         "answer_categories": {
             "santa": [ "Eggnog", "Hot chocolate"],
             "christmas-tree": ["Champagne"],
-            "christmas-wreath": ["Christmas punch", "Christmas coffee", "Cocoa", "Tea", "Cider", "Whiskey", "Brandy"],
+            "christmas-wreath": ["Cocoa", "Tea", "Cider", "Whiskey", "Brandy"],
             "christmas-candle": [ "Apple cider", "Mulled wine", "Peppermint mocha", "Wassail", "Hot buttered rum", "Glühwein", "Ponche navideño", "Tom and Jerry", "Poinsettia cocktail", "Snowball", "Cranberry spritzer",
             "Gingerbread latte", "Candy cane martini"],
             "christmas-tree-topper": ["Peppermint hot chocolate", "Eggnog latte", "Spiked eggnog", "Mulled cider", "Spiced cider", "Sparkling cider", "Glögg", "Jouluglögi", "Rompope", "Ponche crema", "Sorrel drink",
@@ -309,7 +330,7 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 16, #Complete
+        "id": 14,
         "question": "Name a stocking stuffer",
         "answers": [
             "Toothpaste", "Deodorant", "Hand sanitizer", "Pens", "Pencils", "Notebook", "Journal", "Bookmarks", "Erasers", "Markers", "Flashlight", "Gloves", "Mittens", "Scarf", "Hair clips",
@@ -327,10 +348,10 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 17, #Complete
+        "id": 15,
         "question": "Name a plant associated with Christmas",
         "answers": [
-            "Christmas tree", "Poinsettia", "Holly", "Mistletoe", "Ivy", "Amaryllis", "Tree"
+            "Christmas tree", "Poinsettia", "Holly", "Mistletoe", "Ivy", "Amaryllis", "Tree",
             "Pine tree", "Fir tree", "Spruce", "Evergreen", "Cedar", "Rosemary", "Christmas cactus", "Paperwhites",
             "Cyclamen", "Christmas rose", "Cranberry", "Winterberry", "Laurel", "Boxwood", "Eucalyptus",
             "Norfolk Island pine", "Frankincense", "Myrrh", "Cinnamon", "Juniper", "Pine", "Fir", 
@@ -353,10 +374,10 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 19, #Complete
+        "id": 16,
         "question": "Name a category of gifts you receive at Christmas (Jewelry, for example)",
         "answers": [
-            "Toys", "Books", "Clothes", "Electronics", "Perfume", "Tickets", "Technology"
+            "Toys", "Books", "Clothes", "Electronics", "Perfume", "Tickets", "Technology",
             "Jewelry", "Watch", "Video games", "Gift cards", "Cash", "Phone", "Tablet", "Laptop", "Headphones",
             "Smartwatch", "Bike", "Sweater", "Socks", "Slippers", "Pajamas", "Candles", "Cologne",
             "Makeup", "Skincare", "Board game", "Puzzle", "LEGO", "Doll", "Action figure", "Stuffed animal",
@@ -369,12 +390,12 @@ QUESTIONS = [
             "christmas-wreath": ["Perfume", "Tickets", "Watch", "Books", "Video games", "Gift cards", "Cash", "Phone", "Tablet", "Laptop", "Headphones", "Smartwatch", "Shoes", "Chocolate", "Furniture"],
             "christmas-candle": ["Bike", "Sweater", "Socks", "Slippers", "Pajamas", "Candles", "Cologne", "Makeup", "Skincare", "Board game", "Puzzle", "LEGO", "Doll", "Action figure", "Stuffed animal", "Tools"],
             "christmas-tree-topper": [ "Wine", "Out on a Limb", "Alcohol", "Equipment", "Instruments", "Plants", "Subscriptions", "Trips", "Travel", "Memberships", "Cameras", "Stocks", "Bonds"],
-            "one-in-a-rudolph": ["Cooking", "Cookware"],
+            "one-in-a-rudolph": ["Cookware"],
         },
         "points": 10,
     },
     {
-        "id": 20, #Complete
+        "id": 17,
         "question": "Name a Christmas travel destination in the United States (Say the town only)",
         "answers": [
             "New York City", "Chicago", "Boston", "Philadelphia", "Washington, D.C.",
@@ -399,57 +420,57 @@ QUESTIONS = [
         "points": 10,
     },
     {
-        "id": 21, #Complete
+        "id": 18,
         "question": "Name a country with unique Christmas tradition/celebration",
         "answers": [
             "Mexico", "Japan", "Sweden", "Philippines", "Iceland", "Norway",
             "Germany", "Austria", "Finland", "Denmark", "Netherlands", "Belgium", "France", "Italy", "Spain", "Portugal",
             "Poland", "Ukraine", "Russia", "Czech Republic", "Hungary", "Greece", "Ireland", "England", "Scotland",
             "Australia", "New Zealand", "South Africa", "Venezuela", "Guatemala", "Brazil", "Colombia", "Puerto Rico",
-            "Ethiopia", "Lebanon", "India", "South Korea", "China", "Canada", "United States", "Georgia", "Armenia", "Peru"
+            "Ethiopia", "Lebanon", "India", "South Korea", "China", "Canada", "United States", "Georgia", "Armenia", "Peru",
             "Nicaragua", "Jamaica", "Trinidad and Tobago", "Guyana"
         ],
         "answer_categories": {
             "santa": ["United States", "Mexico", "Canada"],
-            "christmas-tree": ["Japan", "Sweden", "Phillippines"],
+            "christmas-tree": ["Japan", "Sweden", "Philippines"],
             "christmas-wreath": ["Norway", "Germany", "Austria", "Finland", "Denmark", "Netherlands", "Belgium", "France", "Italy", "Spain", "Portugal"],
             "christmas-candle": ["Poland", "Ukraine", "Russia", "Czech Republic", "Hungary", "Greece", "Ireland", "England", "Scotland"],
             "christmas-tree-topper": ["Australia", "New Zealand", "South Africa", "Venezuela", "Guatemala", "Brazil", "Colombia", "Puerto Rico",
-                        "Ethiopia", "Lebanon", "India", "South Korea", "China", "Georgia", "Armenia", "Peru"
+                        "Ethiopia", "Lebanon", "India", "South Korea", "China", "Georgia", "Armenia", "Peru",
                         "Nicaragua", "Jamaica", "Trinidad and Tobago", "Guyana"],
             "one-in-a-rudolph": ["Iceland"],
         },
         "points": 10,
     },
     {
-        "id": 23, #Complete
+        "id": 19,
         "question": "Name a gift from The 12 Days of Christmas",
         "answers": [
-            "A partridge in a pear tree", "Two turtle doves", "Three French hens", "Five gold rings", "Five golden rings", "Ten lords-a-leaping", "Seven swans-a-swimming",
-            "Four calling birds", "Four colly birds", "Six geese-a-laying", "Eight maids-a-milking", "Nine ladies dancing",
+            "A partridge in a pear tree", "Two turtle doves", "Three French hens", "Five gold rings", "Ten lords-a-leaping", "Seven swans-a-swimming",
+            "Four calling birds", "Six geese-a-laying", "Eight maids-a-milking", "Nine ladies dancing",
             "Eleven pipers piping", "Twelve drummers drumming",
             "A partridge", "Pear tree", "Turtle doves", "Doves", "French hens", "Calling birds", "Gold rings", "Geese",
             "Swans", "Maids", "Ladies", "Lords", "Pipers", "Drummers", "Dancers"
         ],
         "answer_categories": {
-            "santa": ["A partridge in a pear tree", "A partridge", "Pear tree", "Five gold rings", "Five golden rings", "Gold rings"], 
+            "santa": ["A partridge in a pear tree", "A partridge", "Pear tree", "Five gold rings", "Gold rings"], 
             "christmas-tree": ["Two turtle doves", "Turtle doves", "Doves"],
             "christmas-wreath": ["Three French hens", "French hens"],
-            "christmas-candle": ["Four calling birds", "Four colly birds", "Calling birds", "Six geese-a-laying", "Geese", "Eight maids-a-milking", "Maids", "Eleven pipers piping", "Pipers", "Seven swans-a-swimming", "Swans"],
+            "christmas-candle": ["Four calling birds", "Calling birds", "Six geese-a-laying", "Geese", "Eight maids-a-milking", "Maids", "Eleven pipers piping", "Pipers", "Seven swans-a-swimming", "Swans"],
             "christmas-tree-topper": ["Twelve drummers drumming", "Drummers", "Ten lords-a-leaping", "Lords"],
             "one-in-a-rudolph": ["Nine ladies dancing", "Ladies", "Dancers"],
         },
         "points": 10,
     },
     {
-        "id": 25, #Complete
+        "id": 20,
         "question": "Name an artist with a Christmas album",
         "answers": [
-            "Mariah Carey", "Bing Crosby", "Michael Bublé", "Elvis Presley", "Dolly Parton", "Ariana Grande", "The Chipmunks"
+            "Mariah Carey", "Bing Crosby", "Michael Bublé", "Elvis Presley", "Dolly Parton", "Ariana Grande", "The Chipmunks",
             "Frank Sinatra", "Nat King Cole", "Andy Williams", "Dean Martin", "Johnny Mathis", "Perry Como", "Burl Ives",
             "Brenda Lee", "Justin Bieber", "Kelly Clarkson", "Pentatonix", "Celine Dion", "Josh Groban", "Carrie Underwood",
             "Whitney Houston", "Barbra Streisand", "The Jackson 5", "The Carpenters", "Sia", "John Legend", "Gwen Stefani",
-            "Mannheim Steamroller", "Trans-Siberian Orchestra", "Andrea Bocelli", "Garth Brooks", "Willie Nelson", "The Beach Boys"
+            "Mannheim Steamroller", "Trans-Siberian Orchestra", "Andrea Bocelli", "Garth Brooks", "Willie Nelson", "The Beach Boys",
             "Amy Grant", "Bob Dylan", "Cher", "Barry Manilow", "Neil Diamond", "Idina Menzel", "Kenny Rogers", "Meghan Trainor",
             "Stevie Wonder", "The Ronettes", "NSYNC", "Diana Ross", "The Everly Brothers"
         ],
@@ -458,7 +479,7 @@ QUESTIONS = [
             "christmas-tree": ["Nat King Cole", "Dolly Parton", "Ariana Grande"],
             "christmas-wreath": ["The Beach Boys", "Bob Dylan", "Neil Diamond", "Kelly Clarkson"],
             "christmas-candle": ["NSYNC", "The Ronettes", "Justin Bieber"],
-            "christmas-tree-topper": ["Michael Bublé", "Elvis Presley", "The Chipmunks", "Andy Williams", "Dean Martin", "Johnny Mathis", "Perry Como", "Burl Ives", "Brenda Lee", "Pentatonix", "Celine Dion", "Josh Groban", "Carrie Underwood", "Whitney Houston", "Barbra Streisand"
+            "christmas-tree-topper": ["Michael Bublé", "Elvis Presley", "The Chipmunks", "Andy Williams", "Dean Martin", "Johnny Mathis", "Perry Como", "Burl Ives", "Brenda Lee", "Pentatonix", "Celine Dion", "Josh Groban", "Carrie Underwood", "Whitney Houston", "Barbra Streisand",
                                       "The Carpenters", "Sia", "John Legend", "Gwen Stefani", "Mannheim Steamroller", "Trans-Siberian Orchestra", "Andrea Bocelli", "Garth Brooks", "Willie Nelson", "Amy Grant", "Cher", "Barry Manilow", "Idina Menzel", "Kenny Rogers", "Meghan Trainor", "Stevie Wonder", "Diana Ross", "The Everly Brothers"],
             "one-in-a-rudolph": ["The Jackson 5"],
         },
