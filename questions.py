@@ -20,8 +20,17 @@
 # Q19: Nine ladies dancing, Ladies, Dancers
 # Q20: The Jackson 5
 
-# Optional per-answer fact:
-# "answer_messages": {"Answer text": "Custom fact shown for that answer"},
+# To-Do List: 
+
+# Make this actually work:
+    # Optional per-answer fact:
+    # "answer_messages": {"Answer text": "Custom fact shown for that answer"},
+
+# Improve the UI: Have the correct pictures for each category, add better flavor text, add ebtter background, add better going down animation (Try and copy Krillion's ?)
+# Add sound effects
+# Use AI to think of a krap ton of answers for each category, then just put all those in 60 or 85
+# Have to improve the recognition software, likely with help of AI adding addition answers, as right now it takes "Bing Crosby" but not "Crosy"
+# Need to correct the scoring scale, cause rn I think everything is 10*
 
 ANSWER_CATEGORIES = [
     {
