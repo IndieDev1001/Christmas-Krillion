@@ -21,12 +21,12 @@ EMBEDDED_PACK = re.compile(
     r"[\s\S]*?(</script>)"
 )
 CATEGORY_COLORS = (
-    "#79cfdf",
-    "#ffb16b",
-    "#6af0bb",
-    "#c49aff",
-    "#ff5896",
-    "#8dc8e5",
+    "#d94f54",
+    "#4b9b66",
+    "#2f8156",
+    "#e38b45",
+    "#eabf56",
+    "#bd3f4b",
 )
 
 
