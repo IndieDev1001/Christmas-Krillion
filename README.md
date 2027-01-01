@@ -12,6 +12,8 @@ python3 export_game.py
 The exporter reads `index.html`, validates and expands the answers using
 `answer_matcher.py`, then embeds the current question data back into `index.html`.
 The generated page is self-contained and can also be played offline.
+The question bank exports with 60 seconds per question; custom games can change the
+time limit in the editor.
 
 For answer-based scoring tiers, define the shared tiers in `ANSWER_CATEGORIES` and assign answers in a question's `answer_categories` mapping, keyed by category ID. Answers without an explicit assignment use `DEFAULT_ANSWER_CATEGORY`.
 

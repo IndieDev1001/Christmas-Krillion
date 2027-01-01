@@ -25,6 +25,7 @@ class ExportGameTests(unittest.TestCase):
     def test_python_questions_and_points_are_in_exported_pack(self):
         pack = build_pack(QUESTIONS)
 
+        self.assertEqual(pack["seconds"], 60)
         self.assertEqual(len(pack["questions"]), len(QUESTIONS))
         self.assertEqual(
             pack["description"],

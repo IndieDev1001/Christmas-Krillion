@@ -38,7 +38,7 @@ def build_pack(
     questions: list[dict[str, Any]],
     *,
     title: str = "Christmas Krillion",
-    seconds: int = 30,
+    seconds: int = 60,
 ) -> dict[str, Any]:
     """Convert supported Python questions into the offline game's pack format."""
     if not isinstance(title, str) or not title.strip() or len(title) > 120:
