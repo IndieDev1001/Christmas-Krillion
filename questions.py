@@ -20,17 +20,9 @@
 # Q19: Nine ladies dancing, Ladies, Dancers
 # Q20: The Jackson 5
 
-# To-Do List: 
-
-# Make this actually work:
-    # Optional per-answer fact:
-    # "answer_messages": {"Answer text": "Custom fact shown for that answer"},
-
-# Improve the UI: Have the correct pictures for each category, add better flavor text, add ebtter background, add better going down animation (Try and copy Krillion's ?)
-# Add sound effects
-# Use AI to think of a krap ton of answers for each category, then just put all those in 60 or 85
-# Have to improve the recognition software, likely with help of AI adding addition answers, as right now it takes "Bing Crosby" but not "Crosy"
-# Need to correct the scoring scale, cause rn I think everything is 10*
+# Make default sound louder
+# Remove the edit game, share game, create a game, and restore saved draft button, but keep the functionality,
+# just make the buttons not show up
 
 ANSWER_CATEGORIES = [
     {
@@ -89,9 +81,6 @@ QUESTIONS = [
             "one-in-a-rudolph": ["Cupid"],
         },
         "points": 10,
-        "answer_messages": {
-            "Cupid": "Congratulations on the One-in-a-Rudolph"
-        },
     },
     {
         "id": 2, #Complete
@@ -100,12 +89,12 @@ QUESTIONS = [
             "Cookies", "Milk", "Carrots", "Letter", "Mince pie", "Brandy", "Alcohol", "Shoes", "Porridge", "Biscuits",
             "Sherry", "Whiskey", "Beer", "Wine", "Guinness", "Rum", "Hot chocolate", "Cocoa", "Tea", "Coffee",
             "Water", "Eggnog", "Hay", "Oats", "Apples", "Sugar cubes", "Cake", "Brownies", "Fruitcake", "Gingerbread",
-            "Candy canes", "Cheese", "Pie", "Thank-you note", "Wish list", "Boots",
+            "Candy canes", "Cheese", "Pie", "Thank-you note", "Wish list", "Boots", "Stockings"
         ],
         "answer_categories": {
             "santa": ["Cookies", "Milk", "Shoes", "Boots"],
             "christmas-tree": ["Carrots", "Hay", "Oats", "Apples", "Sugar cubes", "Porridge", "Biscuits"],
-            "christmas-wreath": ["Hot chocolate", "Cocoa", "Tea", "Coffee", "Water", "Eggnog"],
+            "christmas-wreath": ["Hot chocolate", "Cocoa", "Tea", "Coffee", "Water", "Eggnog", "Stockings"],
             "christmas-candle": ["Alcohol", "Brandy", "Sherry", "Whiskey", "Beer", "Wine", "Guinness", "Rum"],
             "christmas-tree-topper": ["Letter", "Thank-you note", "Wish list", "Brownies", "Cake", "Fruitcake", "Gingerbread", "Candy canes", "Cheese", "Pie"],
             "one-in-a-rudolph": ["Mince pie"],
@@ -166,11 +155,11 @@ QUESTIONS = [
             "Peppermint bark", "Fudge", "Cookies", "Cheesecake", "Trifle", "Stollen", "Bûche de Noël",
             "Lebkuchen", "Pfefernusse", "Shortbread", "Snickerdoodles",
             "Rum balls", "Chocolate truffles", "Toffee", "Buckeyes", "Candy canes", "Cinnamon rolls", "Brownies",
-            "Red velvet cake", "Pavlova", "Turrón", "Polvorones", "Panforte", "Rum cake",
+            "Red velvet cake", "Pavlova", "Turrón", "Polvorones", "Panforte", "Rum cake", "Plum pudding"
         ],
         "answer_categories": {
             "santa": ["Gingerbread", "Cookies", "Pie"],
-            "christmas-tree": ["Pudding", "Brownies"],
+            "christmas-tree": ["Pudding", "Brownies", "Plum pudding"],
             "christmas-wreath": ["Fruitcake", "Cheesecake", "Red velvet cake"],
             "christmas-candle": ["Yule log", "Peppermint bark", "Fudge", "Shortbread", "Cinnamon rolls", "Candy canes"],
             "christmas-tree-topper": ["Panettone", "Trifle", "Stollen", "Bûche de Noël", "Lebkuchen", "Pfefernusse", "Snickerdoodles", "Rum balls", "Chocolate truffles", "Toffee", "Buckeyes", "Pavlova", "Turrón", "Polvorones", "Panforte"],
@@ -306,12 +295,12 @@ QUESTIONS = [
             "Packages", "Wrapped gifts", "Bows", "Ribbons", "Toys", "Cat", "Dog", "Cookies", "Nutcracker",
             "Candy canes", "Nativity scene", "Pine needles", "Tree stand", "Water", "Extension cord", "Pets",
             "Christmas village", "Fake snow", "Blanket", "Teddy bears", "Gift tags", "Envelopes", "Gift cards",
-            "Letters", "Slippers", "Ornaments", "Santa figurine", "Branches",
+            "Letters", "Slippers", "Ornaments", "Santa figurine", "Branches", "Coal"
         ],
         "answer_categories": {
             "santa": ["Presents", "Gift", "Boxes", "Packages", "Wrapped gifts"],
             "christmas-tree": ["Tree skirt"],
-            "christmas-wreath": ["Wrapping paper", "Bows", "Ribbons", "Toys", "Cat", "Dog", "Pine needles", "Tree stand", "Pets"],
+            "christmas-wreath": ["Wrapping paper", "Bows", "Ribbons", "Toys", "Cat", "Dog", "Pine needles", "Tree stand", "Pets", "Coal"],
             "christmas-candle": [ "Cookies", "Nutcracker", "Candy canes", "Nativity scene", "Lights"],
             "christmas-tree-topper": ["Water",  "Christmas village", "Fake snow", "Blanket", "Teddy bears", "Gift tags", "Envelopes", "Gift cards", "Letters", "Slippers", "Ornaments", "Santa figurine", "Branches"],
             "one-in-a-rudolph": ["Extension cord"],
@@ -344,10 +333,10 @@ QUESTIONS = [
         "answers": [
             "Toothpaste", "Deodorant", "Hand sanitizer", "Pens", "Pencils", "Notebook", "Journal", "Bookmarks", "Erasers", "Markers", "Flashlight", "Gloves", "Mittens", "Scarf", "Hair clips",
             "Hairbrush", "Nail file", "Soap", "Shampoo", "Face masks", "Stuffed animals", "Fidget toys", "Yo-yos", "Rubik's cube", "Small games", "Cookies", "Popcorn", "Beef jerky", "Tea bags",
-            "Hot sauce", "Fridge magnets", "Sunglasses", "Shoelaces", "Lottery tickets", "Scratch-Off tickets", "Candy", "Toys",
+            "Hot sauce", "Fridge magnets", "Sunglasses", "Shoelaces", "Lottery tickets", "Scratch-Off tickets", "Candy", "Toys", "Coal",
         ],
         "answer_categories": {
-            "santa": ["Toothpaste", "Deodorant", "Hand sanitizer", "Pens", "Pencils", "Candy"],
+            "santa": ["Toothpaste", "Deodorant", "Hand sanitizer", "Pens", "Pencils", "Candy", "Coal"],
             "christmas-tree": ["Notebook", "Journal", "Bookmarks", "Erasers", "Markers"],
             "christmas-wreath": ["Flashlight", "Gloves", "Mittens", "Scarf", "Hair clips", "Stuffed animals", "Fidget toys", "Yo-yos", "Toys"],
             "christmas-candle": ["Hairbrush", "Nail file", "Soap", "Shampoo", "Face masks"],
